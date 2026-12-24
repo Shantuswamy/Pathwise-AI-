@@ -1,0 +1,4303 @@
+{
+  "fields": {
+    "software": {
+      "label": "Software / IT",
+      "keywords": [
+        "coding",
+        "programming",
+        "computer",
+        "app",
+        "web",
+        "ai",
+        "data",
+        "software",
+        "gaming",
+        "cyber"
+      ],
+      "category": "it",
+      "skills": [
+        "logical thinking",
+        "programming basics",
+        "problem solving",
+        "math"
+      ],
+      "careers": [
+        "Software Developer",
+        "Data Scientist",
+        "AI/ML Engineer",
+        "Full-Stack Developer",
+        "Cybersecurity Analyst"
+      ],
+      "degrees": "B.Tech/B.E. (Computer Science) or BCA / B.Sc. CS",
+      "exams": [
+        "JEE Main / JEE Advanced (for IITs)",
+        "University entrance tests",
+        "CUET for DU/central unis"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "CS50 - Introduction to Computer Science",
+            "type": "Free course",
+            "link": "https://cs50.harvard.edu"
+          },
+          {
+            "name": "freeCodeCamp",
+            "type": "Free platform",
+            "link": "https://www.freecodecamp.org"
+          },
+          {
+            "name": "Python for Everybody (Coursera)",
+            "type": "Course",
+            "link": "https://www.coursera.org/specializations/python"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "The Odin Project",
+            "type": "Free full-stack",
+            "link": "https://www.theodinproject.com"
+          },
+          {
+            "name": "LeetCode",
+            "type": "Practice",
+            "link": "https://leetcode.com"
+          },
+          {
+            "name": "GitHub Learning Lab",
+            "type": "Practice",
+            "link": "https://skills.github.com"
+          },
+          {
+            "name": "Harvard CS50 Web Programming",
+            "type": "Course",
+            "link": "https://cs50.harvard.edu/web"
+          }
+        ],
+        "advanced": [
+          {
+            "name": "System Design Primer",
+            "type": "Free resource",
+            "link": "https://github.com/donnemartin/system-design-primer"
+          },
+          {
+            "name": "Google Machine Learning Crash Course",
+            "type": "Free course",
+            "link": "https://developers.google.com/machine-learning/crash-course"
+          },
+          {
+            "name": "AWS / Azure certification paths",
+            "type": "Certification",
+            "link": "https://aws.amazon.com/certification"
+          },
+          {
+            "name": "AWS Certified Developer Course",
+            "type": "Certification",
+            "link": "https://aws.amazon.com/certification"
+          }
+        ]
+      }
+    },
+    "engineering": {
+      "label": "Engineering",
+      "keywords": [
+        "mechanical",
+        "civil",
+        "electrical",
+        "electronics",
+        "automobile",
+        "machine",
+        "robot",
+        "aero",
+        "construction"
+      ],
+      "category": "engineering",
+      "skills": [
+        "math",
+        "physics",
+        "problem solving",
+        "mechanical reasoning"
+      ],
+      "careers": [
+        "Mechanical Engineer",
+        "Civil Engineer",
+        "Electrical Engineer",
+        "Robotics Engineer",
+        "Aerospace Engineer"
+      ],
+      "degrees": "B.Tech/B.E. in the chosen branch",
+      "exams": [
+        "JEE Main / JEE Advanced",
+        "BITSAT",
+        "State engineering entrances"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "Khan Academy - Physics & Math",
+            "type": "Free course",
+            "link": "https://www.khanacademy.org"
+          },
+          {
+            "name": "MIT OpenCourseWare - Intro to Engineering",
+            "type": "Free course",
+            "link": "https://ocw.mit.edu"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "Coursera - Engineering courses",
+            "type": "Course",
+            "link": "https://www.coursera.org"
+          },
+          {
+            "name": "NPTEL Engineering Lectures",
+            "type": "Free lectures",
+            "link": "https://nptel.ac.in"
+          }
+        ],
+        "advanced": [
+          {
+            "name": "EdX - Advanced Engineering Specializations",
+            "type": "Course",
+            "link": "https://www.edx.org"
+          },
+          {
+            "name": "IEEE Resources",
+            "type": "Research",
+            "link": "https://www.ieee.org"
+          },
+          {
+            "name": "Coursera - Robotics Specialization",
+            "type": "Course",
+            "link": "https://www.coursera.org"
+          }
+        ]
+      }
+    },
+    "medical": {
+      "label": "Medical / Health Sciences",
+      "keywords": [
+        "doctor",
+        "nurse",
+        "medicine",
+        "health",
+        "biology",
+        "physio",
+        "pharma",
+        "dentist",
+        "care"
+      ],
+      "category": "medical",
+      "skills": [
+        "biology",
+        "memory",
+        "empathy",
+        "attention to detail"
+      ],
+      "careers": [
+        "Doctor (MBBS/MD)",
+        "Surgeon",
+        "Nurse",
+        "Physiotherapist",
+        "Pharmacist",
+        "Medical Researcher"
+      ],
+      "degrees": "MBBS / BDS / BAMS / B.Sc. Nursing",
+      "exams": [
+        "NEET-UG (MBBS/BDS)",
+        "University-specific tests"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "Khan Academy - Biology & Chemistry",
+            "type": "Free course",
+            "link": "https://www.khanacademy.org"
+          },
+          {
+            "name": "Crash Course Biology",
+            "type": "Free videos",
+            "link": "https://thecrashcourse.com"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "Anki (spaced repetition)",
+            "type": "Study tool",
+            "link": "https://apps.ankiweb.net"
+          },
+          {
+            "name": "First Aid USMLE / NEET prep books",
+            "type": "Books",
+            "link": ""
+          }
+        ],
+        "advanced": [
+          {
+            "name": "Coursera - Medical & Public Health",
+            "type": "Course",
+            "link": "https://www.coursera.org"
+          },
+          {
+            "name": "PubMed for research",
+            "type": "Database",
+            "link": "https://pubmed.ncbi.nlm.nih.gov"
+          },
+          {
+            "name": "Complete Anatomy",
+            "type": "Tool",
+            "link": "https://3d4medical.com"
+          }
+        ]
+      }
+    },
+    "business": {
+      "label": "Business & Management",
+      "keywords": [
+        "business",
+        "finance",
+        "startup",
+        "marketing",
+        "commerce",
+        "account",
+        "management",
+        "entrepreneur",
+        "stock",
+        "sales"
+      ],
+      "category": "business",
+      "skills": [
+        "communication",
+        "leadership",
+        "math",
+        "analytical thinking"
+      ],
+      "careers": [
+        "Financial Analyst",
+        "Marketing Manager",
+        "Entrepreneur",
+        "CA / CPA",
+        "Management Consultant"
+      ],
+      "degrees": "BBA / B.Com / BMS",
+      "exams": [
+        "CUET (for DU colleges)",
+        "IPMAT / JIPMAT (for IIM UG)",
+        "SET (Symbiosis)"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "Khan Academy - Economics & Finance",
+            "type": "Free course",
+            "link": "https://www.khanacademy.org"
+          },
+          {
+            "name": "Coursera - Business Foundations",
+            "type": "Course",
+            "link": "https://www.coursera.org"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "Harvard Business School Online",
+            "type": "Course",
+            "link": "https://online.hbs.edu"
+          },
+          {
+            "name": "Wall Street Prep - Financial Modeling",
+            "type": "Course",
+            "link": "https://www.wallstreetprep.com"
+          }
+        ],
+        "advanced": [
+          {
+            "name": "Coursera - MBA Essentials",
+            "type": "Course",
+            "link": "https://www.coursera.org"
+          },
+          {
+            "name": "LinkedIn Learning - Management",
+            "type": "Course",
+            "link": "https://www.linkedin.com/learning"
+          },
+          {
+            "name": "Harvard Business Review",
+            "type": "Reading",
+            "link": "https://hbr.org"
+          }
+        ]
+      }
+    },
+    "design": {
+      "label": "Design & UX",
+      "keywords": [
+        "design",
+        "art",
+        "drawing",
+        "video",
+        "animation",
+        "photo",
+        "ui",
+        "ux",
+        "fashion",
+        "music",
+        "creative"
+      ],
+      "category": "creative",
+      "skills": [
+        "creativity",
+        "drawing",
+        "observation",
+        "visual thinking"
+      ],
+      "careers": [
+        "UI/UX Designer",
+        "Graphic Designer",
+        "Animator",
+        "Fashion Designer",
+        "Art Director"
+      ],
+      "degrees": "B.Des / BFA / B.Sc. Design",
+      "exams": [
+        "NID DAT",
+        "NIFT entrance",
+        "UCEED (for IIT design)"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "Canva Design School",
+            "type": "Free course",
+            "link": "https://www.canva.com/designschool"
+          },
+          {
+            "name": "Proko - Drawing fundamentals",
+            "type": "Course",
+            "link": "https://www.proko.com"
+          },
+          {
+            "name": "Skillshare - Creative basics",
+            "type": "Course",
+            "link": "https://www.skillshare.com"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "Adobe Creative Cloud tutorials",
+            "type": "Tutorials",
+            "link": "https://helpx.adobe.com"
+          },
+          {
+            "name": "Behance & Dribbble for portfolio",
+            "type": "Portfolio",
+            "link": "https://www.behance.net"
+          }
+        ],
+        "advanced": [
+          {
+            "name": "Google UX Design Certificate",
+            "type": "Certification",
+            "link": "https://www.coursera.org/professional-certificates/google-ux-design"
+          },
+          {
+            "name": "Figma tutorials",
+            "type": "Tool",
+            "link": "https://www.figma.com"
+          },
+          {
+            "name": "Coursera - UI/UX Specialization",
+            "type": "Course",
+            "link": "https://www.coursera.org"
+          }
+        ]
+      }
+    },
+    "law": {
+      "label": "Law",
+      "keywords": [
+        "law",
+        "lawyer",
+        "legal",
+        "justice",
+        "court",
+        "advocate"
+      ],
+      "category": "law",
+      "skills": [
+        "reading",
+        "argumentation",
+        "memory",
+        "analytical thinking"
+      ],
+      "careers": [
+        "Corporate Lawyer",
+        "Civil Judge",
+        "Public Prosecutor",
+        "Legal Advisor",
+        "Legal Researcher"
+      ],
+      "degrees": "BA LLB (5-year integrated)",
+      "exams": [
+        "CLAT",
+        "AILET",
+        "LSAT-India",
+        "CUET (law)"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "Khan Academy - Civics & Government",
+            "type": "Free course",
+            "link": "https://www.khanacademy.org"
+          },
+          {
+            "name": "Legal fundamentals (Indian Constitution)",
+            "type": "Book",
+            "link": ""
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "Lawctopus articles",
+            "type": "Articles",
+            "link": "https://www.lawctopus.com"
+          },
+          {
+            "name": "Moot court practice",
+            "type": "Practice",
+            "link": ""
+          }
+        ],
+        "advanced": [
+          {
+            "name": "Coursera - Constitutional Law",
+            "type": "Course",
+            "link": "https://www.coursera.org"
+          },
+          {
+            "name": "SCC Online / Manupatra",
+            "type": "Research",
+            "link": "https://www.scconline.com"
+          },
+          {
+            "name": "Casebriefs reading practice",
+            "type": "Reading",
+            "link": "https://www.casebriefs.com"
+          }
+        ]
+      }
+    },
+    "science": {
+      "label": "Science & Research",
+      "keywords": [
+        "physics",
+        "chemistry",
+        "math",
+        "research",
+        "space",
+        "lab",
+        "biotech",
+        "scientist"
+      ],
+      "category": "science",
+      "skills": [
+        "curiosity",
+        "math",
+        "analysis",
+        "experimentation"
+      ],
+      "careers": [
+        "Research Scientist",
+        "Physicist",
+        "Chemist",
+        "Biotechnologist",
+        "Data Scientist"
+      ],
+      "degrees": "B.Sc. (Hons) in chosen subject",
+      "exams": [
+        "CUET",
+        "IISER Aptitude Test (IAT)",
+        "NEST"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "Khan Academy - Physics, Chem, Math",
+            "type": "Free course",
+            "link": "https://www.khanacademy.org"
+          },
+          {
+            "name": "Crash Course Science",
+            "type": "Free videos",
+            "link": "https://thecrashcourse.com"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "MIT OpenCourseWare",
+            "type": "Free course",
+            "link": "https://ocw.mit.edu"
+          },
+          {
+            "name": "NPTEL Science courses",
+            "type": "Free lectures",
+            "link": "https://nptel.ac.in"
+          }
+        ],
+        "advanced": [
+          {
+            "name": "Research papers via Google Scholar",
+            "type": "Research",
+            "link": "https://scholar.google.com"
+          },
+          {
+            "name": "Coursera - Advanced Science Specializations",
+            "type": "Course",
+            "link": "https://www.coursera.org"
+          },
+          {
+            "name": "Nature Education Scitable",
+            "type": "Reading",
+            "link": "https://www.nature.com/scitable"
+          }
+        ]
+      }
+    },
+    "arts": {
+      "label": "Arts & Humanities",
+      "keywords": [
+        "history",
+        "psychology",
+        "language",
+        "write",
+        "journal",
+        "teach",
+        "sociology",
+        "philosophy",
+        "social"
+      ],
+      "category": "arts",
+      "skills": [
+        "writing",
+        "empathy",
+        "communication",
+        "critical thinking"
+      ],
+      "careers": [
+        "Psychologist",
+        "Journalist",
+        "Teacher/Professor",
+        "Sociologist",
+        "Content Writer"
+      ],
+      "degrees": "BA (Hons) in chosen subject",
+      "exams": [
+        "CUET",
+        "University-specific tests"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "Khan Academy - Art History",
+            "type": "Free course",
+            "link": "https://www.khanacademy.org"
+          },
+          {
+            "name": "Coursera - Humanities courses",
+            "type": "Course",
+            "link": "https://www.coursera.org"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "edX - Social Sciences",
+            "type": "Course",
+            "link": "https://www.edx.org"
+          },
+          {
+            "name": "YourStory / Medium - writing practice",
+            "type": "Practice",
+            "link": "https://medium.com"
+          }
+        ],
+        "advanced": [
+          {
+            "name": "Coursera - Advanced Humanities",
+            "type": "Course",
+            "link": "https://www.coursera.org"
+          },
+          {
+            "name": "Open access journals",
+            "type": "Research",
+            "link": "https://www.doaj.org"
+          }
+        ]
+      }
+    },
+    "ai": {
+      "label": "Artificial Intelligence & Data Science",
+      "keywords": [
+        "ai",
+        "artificial intelligence",
+        "machine learning",
+        "ml",
+        "data science",
+        "deep learning",
+        "neural",
+        "llm",
+        "chatgpt",
+        "analytics",
+        "nlp",
+        "computer vision"
+      ],
+      "category": "it",
+      "skills": [
+        "programming basics",
+        "math",
+        "analytical thinking",
+        "curiosity",
+        "logical thinking"
+      ],
+      "careers": [
+        "AI Engineer",
+        "Machine Learning Engineer",
+        "Data Scientist",
+        "MLOps Engineer",
+        "AI Research Scientist"
+      ],
+      "degrees": "B.Tech (AI & DS) / B.Sc. Data Science / BCA",
+      "exams": [
+        "JEE Main",
+        "CUET",
+        "University-specific AI/DS programs"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "CS50 - Introduction to Computer Science",
+            "type": "Free course",
+            "link": "https://cs50.harvard.edu"
+          },
+          {
+            "name": "freeCodeCamp",
+            "type": "Free platform",
+            "link": "https://www.freecodecamp.org"
+          },
+          {
+            "name": "Python for Everybody (Coursera)",
+            "type": "Course",
+            "link": "https://www.coursera.org/specializations/python"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "The Odin Project",
+            "type": "Free full-stack",
+            "link": "https://www.theodinproject.com"
+          },
+          {
+            "name": "LeetCode",
+            "type": "Practice",
+            "link": "https://leetcode.com"
+          },
+          {
+            "name": "GitHub Learning Lab",
+            "type": "Practice",
+            "link": "https://skills.github.com"
+          },
+          {
+            "name": "Andrew Ng - Machine Learning (Coursera)",
+            "type": "Course",
+            "link": "https://www.coursera.org/learn/machine-learning"
+          },
+          {
+            "name": "Kaggle Learn - Python & ML",
+            "type": "Practice",
+            "link": "https://www.kaggle.com/learn"
+          },
+          {
+            "name": "fast.ai Practical Deep Learning",
+            "type": "Course",
+            "link": "https://www.fast.ai"
+          }
+        ],
+        "advanced": [
+          {
+            "name": "System Design Primer",
+            "type": "Free resource",
+            "link": "https://github.com/donnemartin/system-design-primer"
+          },
+          {
+            "name": "Google Machine Learning Crash Course",
+            "type": "Free course",
+            "link": "https://developers.google.com/machine-learning/crash-course"
+          },
+          {
+            "name": "AWS / Azure certification paths",
+            "type": "Certification",
+            "link": "https://aws.amazon.com/certification"
+          },
+          {
+            "name": "DeepLearning.AI Specialization",
+            "type": "Course",
+            "link": "https://www.coursera.org/specializations/deep-learning"
+          },
+          {
+            "name": "NPTEL AI/ML courses",
+            "type": "Free lectures",
+            "link": "https://nptel.ac.in"
+          }
+        ]
+      }
+    },
+    "cybersecurity": {
+      "label": "Cybersecurity",
+      "keywords": [
+        "cyber",
+        "cybersecurity",
+        "security",
+        "hacking",
+        "hacker",
+        "ethical hacking",
+        "network security",
+        "forensics",
+        "vulnerability"
+      ],
+      "category": "it",
+      "skills": [
+        "logical thinking",
+        "programming basics",
+        "attention to detail",
+        "problem solving"
+      ],
+      "careers": [
+        "Cybersecurity Analyst",
+        "Ethical Hacker",
+        "Security Engineer",
+        "SOC Analyst",
+        "Digital Forensics Expert"
+      ],
+      "degrees": "B.Tech (Cybersecurity) / B.Sc. Cyber / BCA",
+      "exams": [
+        "JEE Main",
+        "CUET",
+        "University-specific cyber programs"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "CS50 - Introduction to Computer Science",
+            "type": "Free course",
+            "link": "https://cs50.harvard.edu"
+          },
+          {
+            "name": "freeCodeCamp",
+            "type": "Free platform",
+            "link": "https://www.freecodecamp.org"
+          },
+          {
+            "name": "Python for Everybody (Coursera)",
+            "type": "Course",
+            "link": "https://www.coursera.org/specializations/python"
+          },
+          {
+            "name": "TryHackMe - beginner rooms",
+            "type": "Free practice",
+            "link": "https://tryhackme.com"
+          },
+          {
+            "name": "CS50 Cybersecurity",
+            "type": "Free course",
+            "link": "https://cs50.harvard.edu/cybersecurity"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "The Odin Project",
+            "type": "Free full-stack",
+            "link": "https://www.theodinproject.com"
+          },
+          {
+            "name": "LeetCode",
+            "type": "Practice",
+            "link": "https://leetcode.com"
+          },
+          {
+            "name": "GitHub Learning Lab",
+            "type": "Practice",
+            "link": "https://skills.github.com"
+          },
+          {
+            "name": "Hack The Box",
+            "type": "Practice",
+            "link": "https://www.hackthebox.com"
+          },
+          {
+            "name": "CompTIA Security+ training",
+            "type": "Certification",
+            "link": "https://www.comptia.org"
+          },
+          {
+            "name": "SANS free resources",
+            "type": "Reading",
+            "link": "https://www.sans.org"
+          }
+        ],
+        "advanced": [
+          {
+            "name": "System Design Primer",
+            "type": "Free resource",
+            "link": "https://github.com/donnemartin/system-design-primer"
+          },
+          {
+            "name": "Google Machine Learning Crash Course",
+            "type": "Free course",
+            "link": "https://developers.google.com/machine-learning/crash-course"
+          },
+          {
+            "name": "AWS / Azure certification paths",
+            "type": "Certification",
+            "link": "https://aws.amazon.com/certification"
+          },
+          {
+            "name": "OSCP preparation (OffSec)",
+            "type": "Certification",
+            "link": "https://www.offsec.com"
+          },
+          {
+            "name": "CISSP (ISC2)",
+            "type": "Certification",
+            "link": "https://www.isc2.org"
+          },
+          {
+            "name": "NPTEL Cybersecurity courses",
+            "type": "Free lectures",
+            "link": "https://nptel.ac.in"
+          }
+        ]
+      }
+    },
+    "cloud": {
+      "label": "Cloud Computing & DevOps",
+      "keywords": [
+        "cloud",
+        "aws",
+        "azure",
+        "gcp",
+        "devops",
+        "cloud computing",
+        "kubernetes",
+        "infrastructure",
+        "sre",
+        "server"
+      ],
+      "category": "it",
+      "skills": [
+        "programming basics",
+        "problem solving",
+        "logical thinking",
+        "communication"
+      ],
+      "careers": [
+        "Cloud Architect",
+        "DevOps Engineer",
+        "Cloud Engineer",
+        "Site Reliability Engineer",
+        "Solutions Architect"
+      ],
+      "degrees": "B.Tech / BCA / B.Sc. IT + cloud certifications",
+      "exams": [
+        "JEE Main",
+        "CUET",
+        "Certification-based entry (AWS/Azure)"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "CS50 - Introduction to Computer Science",
+            "type": "Free course",
+            "link": "https://cs50.harvard.edu"
+          },
+          {
+            "name": "freeCodeCamp",
+            "type": "Free platform",
+            "link": "https://www.freecodecamp.org"
+          },
+          {
+            "name": "Python for Everybody (Coursera)",
+            "type": "Course",
+            "link": "https://www.coursera.org/specializations/python"
+          },
+          {
+            "name": "AWS Training - cloud foundations",
+            "type": "Free course",
+            "link": "https://aws.amazon.com/training"
+          },
+          {
+            "name": "Azure fundamentals (Microsoft Learn)",
+            "type": "Free course",
+            "link": "https://learn.microsoft.com/training"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "The Odin Project",
+            "type": "Free full-stack",
+            "link": "https://www.theodinproject.com"
+          },
+          {
+            "name": "LeetCode",
+            "type": "Practice",
+            "link": "https://leetcode.com"
+          },
+          {
+            "name": "GitHub Learning Lab",
+            "type": "Practice",
+            "link": "https://skills.github.com"
+          },
+          {
+            "name": "Google Cloud Skills Boost",
+            "type": "Practice",
+            "link": "https://www.cloudskillsboost.google"
+          },
+          {
+            "name": "AWS Certified Cloud Practitioner",
+            "type": "Certification",
+            "link": "https://aws.amazon.com/certification"
+          },
+          {
+            "name": "Kubernetes (K8s) basics",
+            "type": "Practice",
+            "link": "https://kubernetes.io"
+          }
+        ],
+        "advanced": [
+          {
+            "name": "System Design Primer",
+            "type": "Free resource",
+            "link": "https://github.com/donnemartin/system-design-primer"
+          },
+          {
+            "name": "Google Machine Learning Crash Course",
+            "type": "Free course",
+            "link": "https://developers.google.com/machine-learning/crash-course"
+          },
+          {
+            "name": "AWS / Azure certification paths",
+            "type": "Certification",
+            "link": "https://aws.amazon.com/certification"
+          },
+          {
+            "name": "AWS Solutions Architect Associate",
+            "type": "Certification",
+            "link": "https://aws.amazon.com/certification"
+          },
+          {
+            "name": "DevOps Engineer path (Azure)",
+            "type": "Certification",
+            "link": "https://learn.microsoft.com/training"
+          },
+          {
+            "name": "NPTEL Cloud Computing",
+            "type": "Free lectures",
+            "link": "https://nptel.ac.in"
+          }
+        ]
+      }
+    },
+    "finance": {
+      "label": "Finance & Accounting",
+      "keywords": [
+        "finance",
+        "investment",
+        "banking",
+        "ca",
+        "chartered accountant",
+        "wealth",
+        "risk",
+        "trading",
+        "actuarial",
+        "insurance"
+      ],
+      "category": "finance",
+      "skills": [
+        "math",
+        "analytical thinking",
+        "communication",
+        "attention to detail"
+      ],
+      "careers": [
+        "Investment Banker",
+        "Chartered Accountant",
+        "Financial Analyst",
+        "Risk Manager",
+        "Wealth Manager"
+      ],
+      "degrees": "B.Com / BBA (Finance) / CA or CFA track",
+      "exams": [
+        "CUET",
+        "IPMAT / SET",
+        "CA Foundation (after class 12)"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "Khan Academy - Finance & Capital Markets",
+            "type": "Free course",
+            "link": "https://www.khanacademy.org"
+          },
+          {
+            "name": "CA Foundation (ICAI)",
+            "type": "Exam track",
+            "link": "https://www.icai.org"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "Coursera - Financial Markets (Yale)",
+            "type": "Course",
+            "link": "https://www.coursera.org/learn/financial-markets-global"
+          },
+          {
+            "name": "Wall Street Prep - Financial Modeling",
+            "type": "Course",
+            "link": "https://www.wallstreetprep.com"
+          },
+          {
+            "name": "Bloomberg Market Concepts",
+            "type": "Practice",
+            "link": "https://www.bloomberg.com/professional"
+          }
+        ],
+        "advanced": [
+          {
+            "name": "CFA Program (CFA Institute)",
+            "type": "Certification",
+            "link": "https://www.cfainstitute.org"
+          },
+          {
+            "name": "NSE - Investment analysis courses",
+            "type": "Course",
+            "link": "https://www.nseindia.com"
+          },
+          {
+            "name": "Coursera - MBA Essentials",
+            "type": "Course",
+            "link": "https://www.coursera.org"
+          }
+        ]
+      }
+    },
+    "government": {
+      "label": "Government & Civil Services",
+      "keywords": [
+        "civil services",
+        "upsc",
+        "ias",
+        "ips",
+        "government",
+        "police",
+        "defence",
+        "nda",
+        "ssc",
+        "public",
+        "administrator"
+      ],
+      "category": "gov",
+      "skills": [
+        "reading",
+        "memory",
+        "analytical thinking",
+        "communication"
+      ],
+      "careers": [
+        "IAS Officer",
+        "IPS Officer",
+        "IFS Officer",
+        "Civil Services (SSC/State PSC)",
+        "Defence Officer"
+      ],
+      "degrees": "Any bachelor's degree + UPSC / State PSC / SSC prep",
+      "exams": [
+        "UPSC CSE",
+        "SSC CGL",
+        "State PSC",
+        "NDA",
+        "CDS"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "NCERT Polity & History (foundation)",
+            "type": "Books",
+            "link": "https://ncert.nic.in"
+          },
+          {
+            "name": "NDA foundation prep",
+            "type": "Exam track",
+            "link": "https://upsc.gov.in"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "SSC CGL preparation resources",
+            "type": "Exam track",
+            "link": "https://ssc.gov.in"
+          },
+          {
+            "name": "Mrunal / free UPSC current affairs",
+            "type": "Free content",
+            "link": "https://mrunal.org"
+          },
+          {
+            "name": "Sleepy Classes free lectures",
+            "type": "Free lectures",
+            "link": "https://www.sleepyclasses.com"
+          }
+        ],
+        "advanced": [
+          {
+            "name": "UPSC CSE - official syllabus & papers",
+            "type": "Exam track",
+            "link": "https://upsc.gov.in"
+          },
+          {
+            "name": "Vision IAS / Rau's free resources",
+            "type": "Material",
+            "link": "https://www.visionias.in"
+          },
+          {
+            "name": "IGNOU materials for Public Admin",
+            "type": "Course",
+            "link": "https://ignou.ac.in"
+          }
+        ]
+      }
+    },
+    "animation": {
+      "label": "Animation & VFX",
+      "keywords": [
+        "animation",
+        "vfx",
+        "3d",
+        "game design",
+        "motion",
+        "film",
+        "cinema",
+        "character",
+        "blender",
+        "unreal"
+      ],
+      "category": "creative",
+      "skills": [
+        "creativity",
+        "drawing",
+        "visual thinking",
+        "observation"
+      ],
+      "careers": [
+        "2D/3D Animator",
+        "VFX Artist",
+        "Game Designer",
+        "Motion Designer",
+        "Character Artist"
+      ],
+      "degrees": "B.Des (Animation) / B.Sc. Animation / VFX diploma",
+      "exams": [
+        "NID DAT",
+        "NIFT entrance",
+        "UCEED / NATA",
+        "Animation institute tests"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "Canva Design School",
+            "type": "Free course",
+            "link": "https://www.canva.com/designschool"
+          },
+          {
+            "name": "Proko - Drawing fundamentals",
+            "type": "Course",
+            "link": "https://www.proko.com"
+          },
+          {
+            "name": "Skillshare - Creative basics",
+            "type": "Course",
+            "link": "https://www.skillshare.com"
+          },
+          {
+            "name": "Blender - free 3D tutorials",
+            "type": "Free tool",
+            "link": "https://www.blender.org"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "Adobe Creative Cloud tutorials",
+            "type": "Tutorials",
+            "link": "https://helpx.adobe.com"
+          },
+          {
+            "name": "Behance & Dribbble for portfolio",
+            "type": "Portfolio",
+            "link": "https://www.behance.net"
+          },
+          {
+            "name": "After Effects tutorials (Adobe)",
+            "type": "Tutorials",
+            "link": "https://helpx.adobe.com"
+          },
+          {
+            "name": "Unreal Engine learning",
+            "type": "Free tool",
+            "link": "https://www.unrealengine.com"
+          },
+          {
+            "name": "Behance / ArtStation for portfolio",
+            "type": "Portfolio",
+            "link": "https://www.artstation.com"
+          }
+        ],
+        "advanced": [
+          {
+            "name": "Google UX Design Certificate",
+            "type": "Certification",
+            "link": "https://www.coursera.org/professional-certificates/google-ux-design"
+          },
+          {
+            "name": "Figma tutorials",
+            "type": "Tool",
+            "link": "https://www.figma.com"
+          },
+          {
+            "name": "Coursera - UI/UX Specialization",
+            "type": "Course",
+            "link": "https://www.coursera.org"
+          },
+          {
+            "name": "Animation Mentor / online animation schools",
+            "type": "Course",
+            "link": "https://www.animationmentor.com"
+          },
+          {
+            "name": "VFX & filmmaking (FTII / NID workshops)",
+            "type": "Institutes",
+            "link": "https://www.ftii.ac.in"
+          },
+          {
+            "name": "Unity / Unreal game pipelines",
+            "type": "Practice",
+            "link": "https://unity.com"
+          }
+        ]
+      }
+    },
+    "aviation": {
+      "label": "Aviation & Pilot Training",
+      "category": "aviation",
+      "keywords": [
+        "pilot",
+        "aviation",
+        "flying",
+        "airline",
+        "dgca",
+        "aircraft",
+        "air force",
+        "commercial pilot",
+        "cpl",
+        "helicopter"
+      ],
+      "skills": [
+        "math",
+        "physics",
+        "alertness",
+        "communication",
+        "discipline"
+      ],
+      "careers": [
+        "Commercial Pilot",
+        "Airline Pilot",
+        "Flight Instructor",
+        "Air Traffic Controller",
+        "Aviation Engineer"
+      ],
+      "degrees": "CPL (Commercial Pilot Licence) via DGCA-approved FTO, or B.Sc. Aviation",
+      "exams": [
+        "DGCA CPL exams (5 papers)",
+        "NDA (Air Force - flying branch)",
+        "IGRUA / FTO entrance",
+        "CDS"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "DGCA ground school syllabus (air regs, navigation, meteorology)",
+            "type": "Books",
+            "link": "https://dgca.gov.in"
+          },
+          {
+            "name": "GroundSchool ATPL question banks",
+            "type": "Practice",
+            "link": "https://www.groundschool.co.uk"
+          },
+          {
+            "name": "Khan Academy - Physics for aerodynamics",
+            "type": "Free course",
+            "link": "https://www.khanacademy.org"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "Flying training at DGCA-approved FTOs",
+            "type": "Training",
+            "link": "https://dgca.gov.in"
+          },
+          {
+            "name": "Radio Telephony Restricted (RTR) licence",
+            "type": "Certification",
+            "link": "https://dot.gov.in"
+          }
+        ],
+        "advanced": [
+          {
+            "name": "ATPL (frozen) theory - DGCA",
+            "type": "Certification",
+            "link": "https://dgca.gov.in"
+          },
+          {
+            "name": "CPL hours build-up + type rating",
+            "type": "Training",
+            "link": "https://www.caegondia.com"
+          },
+          {
+            "name": "Airline cadet pilot programmes",
+            "type": "Program",
+            "link": "https://www.airindia.in"
+          }
+        ]
+      }
+    },
+    "education": {
+      "label": "Education & Teaching",
+      "category": "education",
+      "keywords": [
+        "teacher",
+        "teaching",
+        "education",
+        "professor",
+        "lecturer",
+        "tutor",
+        "school",
+        "b.ed",
+        "ctet",
+        "tet",
+        "mentor",
+        "educator"
+      ],
+      "skills": [
+        "communication",
+        "patience",
+        "empathy",
+        "subject knowledge"
+      ],
+      "careers": [
+        "School Teacher",
+        "Lecturer / Professor",
+        "Special Educator",
+        "Curriculum Designer",
+        "Education Consultant"
+      ],
+      "degrees": "B.Ed / B.A B.Ed / B.Sc B.Ed, or D.El.Ed",
+      "exams": [
+        "CTET",
+        "State TET",
+        "D.El.Ed entrance",
+        "UGC-NET (Lectureship)"
+      ],
+      "resources": {
+        "basics": [
+          {
+            "name": "NCERT study material (foundation)",
+            "type": "Books",
+            "link": "https://ncert.nic.in"
+          },
+          {
+            "name": "DIKSHA portal - teaching resources",
+            "type": "Free platform",
+            "link": "https://diksha.gov.in"
+          }
+        ],
+        "intermediate": [
+          {
+            "name": "B.Ed entrance preparation resources",
+            "type": "Exam track",
+            "link": "https://www.nta.ac.in"
+          },
+          {
+            "name": "CTET / TET preparation books",
+            "type": "Books",
+            "link": ""
+          }
+        ],
+        "advanced": [
+          {
+            "name": "NISHTHA teacher training modules",
+            "type": "Course",
+            "link": "https://diksha.gov.in"
+          },
+          {
+            "name": "Coursera - Teaching specializations",
+            "type": "Course",
+            "link": "https://www.coursera.org"
+          },
+          {
+            "name": "IGNOU B.Ed / M.Ed materials",
+            "type": "Course",
+            "link": "https://ignou.ac.in"
+          }
+        ]
+      }
+    }
+  },
+  "colleges": [
+    {
+      "name": "Indian Institute of Technology (IIT) Delhi",
+      "location": "New Delhi, India",
+      "fields": [
+        "engineering",
+        "software"
+      ],
+      "type": "Public",
+      "annual_fee": 245000,
+      "currency": "INR",
+      "rating": 9.4,
+      "degrees": [
+        "B.Tech",
+        "M.Tech",
+        "MBA"
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology (IIT) Bombay",
+      "location": "Mumbai, India",
+      "fields": [
+        "engineering",
+        "software"
+      ],
+      "type": "Public",
+      "annual_fee": 245000,
+      "currency": "INR",
+      "rating": 9.3,
+      "degrees": [
+        "B.Tech",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "National Institute of Technology (NIT) Trichy",
+      "location": "Tamil Nadu, India",
+      "fields": [
+        "engineering"
+      ],
+      "type": "Public",
+      "annual_fee": 160000,
+      "currency": "INR",
+      "rating": 8.6,
+      "degrees": [
+        "B.Tech",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "Vellore Institute of Technology (VIT)",
+      "location": "Vellore, India",
+      "fields": [
+        "engineering",
+        "software"
+      ],
+      "type": "Private",
+      "annual_fee": 198000,
+      "currency": "INR",
+      "rating": 8.2,
+      "degrees": [
+        "B.Tech",
+        "MCA"
+      ]
+    },
+    {
+      "name": "Christ University",
+      "location": "Bengaluru, India",
+      "fields": [
+        "business",
+        "arts",
+        "law"
+      ],
+      "type": "Private",
+      "annual_fee": 250000,
+      "currency": "INR",
+      "rating": 8.1,
+      "degrees": [
+        "BBA",
+        "B.Com",
+        "BA",
+        "BA LLB"
+      ]
+    },
+    {
+      "name": "All India Institute of Medical Sciences (AIIMS) Delhi",
+      "location": "New Delhi, India",
+      "fields": [
+        "medical"
+      ],
+      "type": "Public",
+      "annual_fee": 50000,
+      "currency": "INR",
+      "rating": 9.6,
+      "degrees": [
+        "MBBS",
+        "MD",
+        "BSc Nursing"
+      ]
+    },
+    {
+      "name": "Christian Medical College (CMC) Vellore",
+      "location": "Tamil Nadu, India",
+      "fields": [
+        "medical"
+      ],
+      "type": "Private",
+      "annual_fee": 120000,
+      "currency": "INR",
+      "rating": 9.1,
+      "degrees": [
+        "MBBS",
+        "BSc Nursing",
+        "Allied Health"
+      ]
+    },
+    {
+      "name": "Indian Institute of Science (IISc)",
+      "location": "Bengaluru, India",
+      "fields": [
+        "science",
+        "engineering"
+      ],
+      "type": "Public",
+      "annual_fee": 60000,
+      "currency": "INR",
+      "rating": 9.5,
+      "degrees": [
+        "BSc (Research)",
+        "MSc",
+        "PhD"
+      ]
+    },
+    {
+      "name": "St. Stephen's College",
+      "location": "New Delhi, India",
+      "fields": [
+        "arts",
+        "science"
+      ],
+      "type": "Public",
+      "annual_fee": 45000,
+      "currency": "INR",
+      "rating": 8.8,
+      "degrees": [
+        "BA",
+        "BSc"
+      ]
+    },
+    {
+      "name": "National Institute of Design (NID)",
+      "location": "Ahmedabad, India",
+      "fields": [
+        "design"
+      ],
+      "type": "Public",
+      "annual_fee": 380000,
+      "currency": "INR",
+      "rating": 9.0,
+      "degrees": [
+        "B.Des",
+        "M.Des"
+      ]
+    },
+    {
+      "name": "National Institute of Fashion Technology (NIFT)",
+      "location": "Multiple campuses, India",
+      "fields": [
+        "design"
+      ],
+      "type": "Public",
+      "annual_fee": 260000,
+      "currency": "INR",
+      "rating": 8.5,
+      "degrees": [
+        "B.Des",
+        "M.Des"
+      ]
+    },
+    {
+      "name": "National Law School of India University (NLSIU)",
+      "location": "Bengaluru, India",
+      "fields": [
+        "law"
+      ],
+      "type": "Public",
+      "annual_fee": 320000,
+      "currency": "INR",
+      "rating": 9.2,
+      "degrees": [
+        "BA LLB",
+        "LLM"
+      ]
+    },
+    {
+      "name": "Delhi University - Faculty of Law (Campus Law Centre)",
+      "location": "New Delhi, India",
+      "fields": [
+        "law"
+      ],
+      "type": "Public",
+      "annual_fee": 42000,
+      "currency": "INR",
+      "rating": 8.3,
+      "degrees": [
+        "LLB",
+        "LLM"
+      ]
+    },
+    {
+      "name": "Indian School of Business (ISB)",
+      "location": "Hyderabad, India",
+      "fields": [
+        "business"
+      ],
+      "type": "Private",
+      "annual_fee": 3200000,
+      "currency": "INR",
+      "rating": 9.4,
+      "degrees": [
+        "PGP (MBA)"
+      ]
+    },
+    {
+      "name": "IIM Ahmedabad",
+      "location": "Ahmedabad, India",
+      "fields": [
+        "business"
+      ],
+      "type": "Public",
+      "annual_fee": 2600000,
+      "currency": "INR",
+      "rating": 9.5,
+      "degrees": [
+        "MBA",
+        "PGP"
+      ]
+    },
+    {
+      "name": "Symbiosis Institute of Business Management",
+      "location": "Pune, India",
+      "fields": [
+        "business"
+      ],
+      "type": "Private",
+      "annual_fee": 550000,
+      "currency": "INR",
+      "rating": 8.7,
+      "degrees": [
+        "BBA",
+        "MBA"
+      ]
+    },
+    {
+      "name": "IIIT Hyderabad",
+      "location": "Hyderabad, India",
+      "fields": [
+        "software"
+      ],
+      "type": "Public",
+      "annual_fee": 200000,
+      "currency": "INR",
+      "rating": 9.1,
+      "degrees": [
+        "B.Tech (CS)",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "Manipal Institute of Technology",
+      "location": "Manipal, India",
+      "fields": [
+        "engineering",
+        "software"
+      ],
+      "type": "Private",
+      "annual_fee": 350000,
+      "currency": "INR",
+      "rating": 8.4,
+      "degrees": [
+        "B.Tech"
+      ]
+    },
+    {
+      "name": "Harvard University",
+      "location": "Cambridge, USA",
+      "fields": [
+        "software",
+        "science",
+        "business",
+        "law",
+        "arts"
+      ],
+      "type": "Private",
+      "annual_fee": 5450000,
+      "currency": "INR",
+      "rating": 9.8,
+      "degrees": [
+        "BA",
+        "BS",
+        "MBA",
+        "JD"
+      ]
+    },
+    {
+      "name": "Massachusetts Institute of Technology (MIT)",
+      "location": "Cambridge, USA",
+      "fields": [
+        "software",
+        "engineering",
+        "science"
+      ],
+      "type": "Private",
+      "annual_fee": 5450000,
+      "currency": "INR",
+      "rating": 9.9,
+      "degrees": [
+        "BS",
+        "MS",
+        "PhD"
+      ]
+    },
+    {
+      "name": "Stanford University",
+      "location": "California, USA",
+      "fields": [
+        "software",
+        "engineering",
+        "business",
+        "science"
+      ],
+      "type": "Private",
+      "annual_fee": 5450000,
+      "currency": "INR",
+      "rating": 9.7,
+      "degrees": [
+        "BS",
+        "MS",
+        "MBA"
+      ]
+    },
+    {
+      "name": "University of Oxford",
+      "location": "Oxford, UK",
+      "fields": [
+        "arts",
+        "science",
+        "law",
+        "medical"
+      ],
+      "type": "Public",
+      "annual_fee": 3900000,
+      "currency": "INR",
+      "rating": 9.6,
+      "degrees": [
+        "BA",
+        "BSc",
+        "MBBS"
+      ]
+    },
+    {
+      "name": "University of Cambridge",
+      "location": "Cambridge, UK",
+      "fields": [
+        "engineering",
+        "science",
+        "medical",
+        "law"
+      ],
+      "type": "Public",
+      "annual_fee": 3900000,
+      "currency": "INR",
+      "rating": 9.6,
+      "degrees": [
+        "BA",
+        "BSc",
+        "MEng"
+      ]
+    },
+    {
+      "name": "ETH Zurich",
+      "location": "Zurich, Switzerland",
+      "fields": [
+        "engineering",
+        "science",
+        "software"
+      ],
+      "type": "Public",
+      "annual_fee": 150000,
+      "currency": "INR",
+      "rating": 9.4,
+      "degrees": [
+        "BSc",
+        "MSc"
+      ]
+    },
+    {
+      "name": "National University of Singapore (NUS)",
+      "location": "Singapore",
+      "fields": [
+        "software",
+        "engineering",
+        "business",
+        "science"
+      ],
+      "type": "Public",
+      "annual_fee": 2200000,
+      "currency": "INR",
+      "rating": 9.2,
+      "degrees": [
+        "BEng",
+        "BSc",
+        "BBA"
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology (IIT) Madras",
+      "location": "Chennai, India",
+      "fields": [
+        "engineering",
+        "software",
+        "ai"
+      ],
+      "type": "Public",
+      "annual_fee": 245000,
+      "currency": "INR",
+      "rating": 9.3,
+      "degrees": [
+        "B.Tech",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology (IIT) Kanpur",
+      "location": "Kanpur, India",
+      "fields": [
+        "engineering",
+        "software",
+        "ai"
+      ],
+      "type": "Public",
+      "annual_fee": 245000,
+      "currency": "INR",
+      "rating": 9.1,
+      "degrees": [
+        "B.Tech",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology (IIT) Kharagpur",
+      "location": "Kharagpur, India",
+      "fields": [
+        "engineering",
+        "software"
+      ],
+      "type": "Public",
+      "annual_fee": 245000,
+      "currency": "INR",
+      "rating": 9.0,
+      "degrees": [
+        "B.Tech",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology (IIT) Hyderabad",
+      "location": "Hyderabad, India",
+      "fields": [
+        "engineering",
+        "software",
+        "ai"
+      ],
+      "type": "Public",
+      "annual_fee": 245000,
+      "currency": "INR",
+      "rating": 8.8,
+      "degrees": [
+        "B.Tech",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology (IIT) Guwahati",
+      "location": "Guwahati, India",
+      "fields": [
+        "engineering",
+        "software",
+        "ai"
+      ],
+      "type": "Public",
+      "annual_fee": 245000,
+      "currency": "INR",
+      "rating": 8.9,
+      "degrees": [
+        "B.Tech",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "National Institute of Technology (NIT) Surathkal",
+      "location": "Karnataka, India",
+      "fields": [
+        "engineering"
+      ],
+      "type": "Public",
+      "annual_fee": 160000,
+      "currency": "INR",
+      "rating": 8.5,
+      "degrees": [
+        "B.Tech",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "BITS Pilani",
+      "location": "Pilani, India",
+      "fields": [
+        "engineering",
+        "software",
+        "ai"
+      ],
+      "type": "Private",
+      "annual_fee": 585000,
+      "currency": "INR",
+      "rating": 9.0,
+      "degrees": [
+        "B.E",
+        "B.Tech",
+        "M.E"
+      ]
+    },
+    {
+      "name": "RV College of Engineering",
+      "location": "Bengaluru, India",
+      "fields": [
+        "engineering",
+        "software",
+        "ai"
+      ],
+      "type": "Private",
+      "annual_fee": 420000,
+      "currency": "INR",
+      "rating": 8.3,
+      "degrees": [
+        "B.E",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "BMS College of Engineering",
+      "location": "Bengaluru, India",
+      "fields": [
+        "engineering"
+      ],
+      "type": "Private",
+      "annual_fee": 400000,
+      "currency": "INR",
+      "rating": 8.0,
+      "degrees": [
+        "B.E"
+      ]
+    },
+    {
+      "name": "PES University",
+      "location": "Bengaluru, India",
+      "fields": [
+        "software",
+        "ai",
+        "engineering"
+      ],
+      "type": "Private",
+      "annual_fee": 360000,
+      "currency": "INR",
+      "rating": 8.1,
+      "degrees": [
+        "B.Tech",
+        "BBA"
+      ]
+    },
+    {
+      "name": "Delhi Technological University (DTU)",
+      "location": "New Delhi, India",
+      "fields": [
+        "engineering",
+        "software"
+      ],
+      "type": "Public",
+      "annual_fee": 230000,
+      "currency": "INR",
+      "rating": 8.4,
+      "degrees": [
+        "B.Tech",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "College of Engineering Pune (COEP)",
+      "location": "Pune, India",
+      "fields": [
+        "engineering"
+      ],
+      "type": "Public",
+      "annual_fee": 120000,
+      "currency": "INR",
+      "rating": 8.2,
+      "degrees": [
+        "B.Tech"
+      ]
+    },
+    {
+      "name": "Sardar Patel Institute of Technology (SPIT)",
+      "location": "Mumbai, India",
+      "fields": [
+        "engineering",
+        "software"
+      ],
+      "type": "Private",
+      "annual_fee": 250000,
+      "currency": "INR",
+      "rating": 8.0,
+      "degrees": [
+        "B.Tech"
+      ]
+    },
+    {
+      "name": "Anna University (CEG)",
+      "location": "Chennai, India",
+      "fields": [
+        "engineering",
+        "software"
+      ],
+      "type": "Public",
+      "annual_fee": 90000,
+      "currency": "INR",
+      "rating": 8.3,
+      "degrees": [
+        "B.E",
+        "B.Tech"
+      ]
+    },
+    {
+      "name": "Jadavpur University",
+      "location": "Kolkata, India",
+      "fields": [
+        "engineering",
+        "science",
+        "arts"
+      ],
+      "type": "Public",
+      "annual_fee": 25000,
+      "currency": "INR",
+      "rating": 8.7,
+      "degrees": [
+        "B.Tech",
+        "BSc",
+        "BA"
+      ]
+    },
+    {
+      "name": "SRM Institute of Science & Technology",
+      "location": "Chennai, India",
+      "fields": [
+        "engineering",
+        "software",
+        "ai",
+        "cybersecurity"
+      ],
+      "type": "Private",
+      "annual_fee": 450000,
+      "currency": "INR",
+      "rating": 7.9,
+      "degrees": [
+        "B.Tech",
+        "BBA"
+      ]
+    },
+    {
+      "name": "Amrita Vishwa Vidyapeetham",
+      "location": "Coimbatore, India",
+      "fields": [
+        "engineering",
+        "software",
+        "medical",
+        "ai"
+      ],
+      "type": "Private",
+      "annual_fee": 400000,
+      "currency": "INR",
+      "rating": 8.2,
+      "degrees": [
+        "B.Tech",
+        "MBBS"
+      ]
+    },
+    {
+      "name": "Chandigarh University",
+      "location": "Chandigarh, India",
+      "fields": [
+        "software",
+        "ai",
+        "business",
+        "design",
+        "cloud"
+      ],
+      "type": "Private",
+      "annual_fee": 300000,
+      "currency": "INR",
+      "rating": 7.7,
+      "degrees": [
+        "B.Tech",
+        "BCA",
+        "BBA",
+        "B.Des"
+      ]
+    },
+    {
+      "name": "BITS Hyderabad",
+      "location": "Hyderabad, India",
+      "fields": [
+        "engineering",
+        "software",
+        "ai",
+        "cloud"
+      ],
+      "type": "Private",
+      "annual_fee": 590000,
+      "currency": "INR",
+      "rating": 8.8,
+      "degrees": [
+        "B.E",
+        "B.Tech"
+      ]
+    },
+    {
+      "name": "Amity University",
+      "location": "Noida, India",
+      "fields": [
+        "business",
+        "software",
+        "design",
+        "ai",
+        "cybersecurity"
+      ],
+      "type": "Private",
+      "annual_fee": 450000,
+      "currency": "INR",
+      "rating": 7.6,
+      "degrees": [
+        "BBA",
+        "B.Tech",
+        "B.Des"
+      ]
+    },
+    {
+      "name": "Banaras Hindu University (BHU)",
+      "location": "Varanasi, India",
+      "fields": [
+        "medical",
+        "science",
+        "arts",
+        "engineering"
+      ],
+      "type": "Public",
+      "annual_fee": 30000,
+      "currency": "INR",
+      "rating": 8.5,
+      "degrees": [
+        "MBBS",
+        "BSc",
+        "BA",
+        "B.Tech"
+      ]
+    },
+    {
+      "name": "St. Xavier's College Mumbai",
+      "location": "Mumbai, India",
+      "fields": [
+        "arts",
+        "science",
+        "business"
+      ],
+      "type": "Private",
+      "annual_fee": 40000,
+      "currency": "INR",
+      "rating": 8.2,
+      "degrees": [
+        "BA",
+        "BSc"
+      ]
+    },
+    {
+      "name": "University of Mumbai",
+      "location": "Mumbai, India",
+      "fields": [
+        "business",
+        "arts",
+        "science",
+        "finance"
+      ],
+      "type": "Public",
+      "annual_fee": 30000,
+      "currency": "INR",
+      "rating": 7.8,
+      "degrees": [
+        "B.Com",
+        "BA",
+        "BSc"
+      ]
+    },
+    {
+      "name": "Loyola College Chennai",
+      "location": "Chennai, India",
+      "fields": [
+        "arts",
+        "science",
+        "business"
+      ],
+      "type": "Private",
+      "annual_fee": 40000,
+      "currency": "INR",
+      "rating": 8.1,
+      "degrees": [
+        "BA",
+        "BSc",
+        "B.Com"
+      ]
+    },
+    {
+      "name": "Presidency University Kolkata",
+      "location": "Kolkata, India",
+      "fields": [
+        "science",
+        "arts"
+      ],
+      "type": "Public",
+      "annual_fee": 25000,
+      "currency": "INR",
+      "rating": 8.3,
+      "degrees": [
+        "BSc",
+        "BA"
+      ]
+    },
+    {
+      "name": "Hansraj College (DU)",
+      "location": "New Delhi, India",
+      "fields": [
+        "arts",
+        "science",
+        "business"
+      ],
+      "type": "Public",
+      "annual_fee": 30000,
+      "currency": "INR",
+      "rating": 8.2,
+      "degrees": [
+        "BA",
+        "BSc",
+        "B.Com"
+      ]
+    },
+    {
+      "name": "Ramjas College (DU)",
+      "location": "New Delhi, India",
+      "fields": [
+        "arts",
+        "science",
+        "business"
+      ],
+      "type": "Public",
+      "annual_fee": 30000,
+      "currency": "INR",
+      "rating": 8.1,
+      "degrees": [
+        "BA",
+        "BSc",
+        "B.Com"
+      ]
+    },
+    {
+      "name": "Narsee Monjee Institute (NMIMS)",
+      "location": "Mumbai, India",
+      "fields": [
+        "business",
+        "finance",
+        "design"
+      ],
+      "type": "Private",
+      "annual_fee": 650000,
+      "currency": "INR",
+      "rating": 8.6,
+      "degrees": [
+        "BBA",
+        "MBA",
+        "B.Des"
+      ]
+    },
+    {
+      "name": "IIFT Delhi",
+      "location": "New Delhi, India",
+      "fields": [
+        "business",
+        "finance"
+      ],
+      "type": "Public",
+      "annual_fee": 1200000,
+      "currency": "INR",
+      "rating": 8.9,
+      "degrees": [
+        "MBA (IB)"
+      ]
+    },
+    {
+      "name": "NALSAR University of Law",
+      "location": "Hyderabad, India",
+      "fields": [
+        "law"
+      ],
+      "type": "Public",
+      "annual_fee": 300000,
+      "currency": "INR",
+      "rating": 8.7,
+      "degrees": [
+        "BA LLB",
+        "LLM"
+      ]
+    },
+    {
+      "name": "Gujarat National Law University (GNLU)",
+      "location": "Gandhinagar, India",
+      "fields": [
+        "law"
+      ],
+      "type": "Public",
+      "annual_fee": 250000,
+      "currency": "INR",
+      "rating": 8.5,
+      "degrees": [
+        "BA LLB",
+        "LLM"
+      ]
+    },
+    {
+      "name": "Symbiosis Law School (SLS) Pune",
+      "location": "Pune, India",
+      "fields": [
+        "law"
+      ],
+      "type": "Private",
+      "annual_fee": 350000,
+      "currency": "INR",
+      "rating": 8.3,
+      "degrees": [
+        "BA LLB",
+        "LLB"
+      ]
+    },
+    {
+      "name": "MIT Institute of Design",
+      "location": "Pune, India",
+      "fields": [
+        "design",
+        "animation"
+      ],
+      "type": "Private",
+      "annual_fee": 450000,
+      "currency": "INR",
+      "rating": 8.0,
+      "degrees": [
+        "B.Des"
+      ]
+    },
+    {
+      "name": "FTII Pune",
+      "location": "Pune, India",
+      "fields": [
+        "animation",
+        "design",
+        "arts"
+      ],
+      "type": "Public",
+      "annual_fee": 250000,
+      "currency": "INR",
+      "rating": 8.4,
+      "degrees": [
+        "Film & TV"
+      ]
+    },
+    {
+      "name": "Whistling Woods International",
+      "location": "Mumbai, India",
+      "fields": [
+        "animation",
+        "design"
+      ],
+      "type": "Private",
+      "annual_fee": 400000,
+      "currency": "INR",
+      "rating": 7.7,
+      "degrees": [
+        "B.Sc Animation"
+      ]
+    },
+    {
+      "name": "International Institute of Information Technology Bhubaneswar",
+      "location": "Bhubaneswar, India",
+      "fields": [
+        "engineering",
+        "software",
+        "ai"
+      ],
+      "type": "Public",
+      "annual_fee": 250000,
+      "currency": "INR",
+      "rating": 7.8,
+      "degrees": [
+        "B.Tech"
+      ]
+    },
+    {
+      "name": "National Forensic Sciences University",
+      "location": "Gandhinagar, India",
+      "fields": [
+        "cybersecurity",
+        "science",
+        "government"
+      ],
+      "type": "Public",
+      "annual_fee": 200000,
+      "currency": "INR",
+      "rating": 7.9,
+      "degrees": [
+        "B.Sc Cyber",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "University of Hyderabad",
+      "location": "Hyderabad, India",
+      "fields": [
+        "science",
+        "arts",
+        "business"
+      ],
+      "type": "Public",
+      "annual_fee": 40000,
+      "currency": "INR",
+      "rating": 8.3,
+      "degrees": [
+        "BSc",
+        "BA"
+      ]
+    },
+    {
+      "name": "Jamia Millia Islamia",
+      "location": "New Delhi, India",
+      "fields": [
+        "engineering",
+        "science",
+        "arts"
+      ],
+      "type": "Public",
+      "annual_fee": 60000,
+      "currency": "INR",
+      "rating": 7.9,
+      "degrees": [
+        "B.Tech",
+        "BSc",
+        "BA"
+      ]
+    },
+    {
+      "name": "Aligarh Muslim University",
+      "location": "Aligarh, India",
+      "fields": [
+        "engineering",
+        "science",
+        "arts",
+        "business"
+      ],
+      "type": "Public",
+      "annual_fee": 45000,
+      "currency": "INR",
+      "rating": 7.8,
+      "degrees": [
+        "B.Tech",
+        "BSc",
+        "BA"
+      ]
+    },
+    {
+      "name": "Carnegie Mellon University",
+      "location": "Pittsburgh, USA",
+      "fields": [
+        "software",
+        "ai",
+        "cybersecurity",
+        "engineering"
+      ],
+      "type": "Private",
+      "annual_fee": 5200000,
+      "currency": "INR",
+      "rating": 9.6,
+      "degrees": [
+        "BS",
+        "MS"
+      ]
+    },
+    {
+      "name": "University of Waterloo",
+      "location": "Ontario, Canada",
+      "fields": [
+        "software",
+        "ai",
+        "engineering",
+        "cybersecurity"
+      ],
+      "type": "Public",
+      "annual_fee": 1800000,
+      "currency": "INR",
+      "rating": 8.9,
+      "degrees": [
+        "BSE",
+        "BCS"
+      ]
+    },
+    {
+      "name": "University of Melbourne",
+      "location": "Melbourne, Australia",
+      "fields": [
+        "software",
+        "ai",
+        "science",
+        "business",
+        "law"
+      ],
+      "type": "Public",
+      "annual_fee": 2100000,
+      "currency": "INR",
+      "rating": 8.8,
+      "degrees": [
+        "BSc",
+        "BA",
+        "BCom"
+      ]
+    },
+    {
+      "name": "AIIMS New Delhi",
+      "location": "New Delhi, India",
+      "fields": [
+        "medical"
+      ],
+      "type": "Public",
+      "annual_fee": 10000,
+      "currency": "INR",
+      "rating": 9.8,
+      "degrees": [
+        "MBBS",
+        "MD"
+      ]
+    },
+    {
+      "name": "Christian Medical College Vellore",
+      "location": "Vellore, India",
+      "fields": [
+        "medical"
+      ],
+      "type": "Private",
+      "annual_fee": 100000,
+      "currency": "INR",
+      "rating": 9.5,
+      "degrees": [
+        "MBBS",
+        "MD",
+        "B.Sc. Nursing"
+      ]
+    },
+    {
+      "name": "JIPMER Puducherry",
+      "location": "Puducherry, India",
+      "fields": [
+        "medical"
+      ],
+      "type": "Public",
+      "annual_fee": 10000,
+      "currency": "INR",
+      "rating": 9.4,
+      "degrees": [
+        "MBBS",
+        "MD"
+      ]
+    },
+    {
+      "name": "Maulana Azad Medical College",
+      "location": "New Delhi, India",
+      "fields": [
+        "medical"
+      ],
+      "type": "Public",
+      "annual_fee": 50000,
+      "currency": "INR",
+      "rating": 9.3,
+      "degrees": [
+        "MBBS",
+        "MD"
+      ]
+    },
+    {
+      "name": "King George's Medical University",
+      "location": "Lucknow, India",
+      "fields": [
+        "medical"
+      ],
+      "type": "Public",
+      "annual_fee": 100000,
+      "currency": "INR",
+      "rating": 8.9,
+      "degrees": [
+        "MBBS",
+        "BDS",
+        "MD"
+      ]
+    },
+    {
+      "name": "National Law University Delhi",
+      "location": "New Delhi, India",
+      "fields": [
+        "law"
+      ],
+      "type": "Public",
+      "annual_fee": 250000,
+      "currency": "INR",
+      "rating": 9.5,
+      "degrees": [
+        "BA LLB",
+        "LLM"
+      ]
+    },
+    {
+      "name": "Gujarat National Law University",
+      "location": "Gandhinagar, India",
+      "fields": [
+        "law"
+      ],
+      "type": "Public",
+      "annual_fee": 300000,
+      "currency": "INR",
+      "rating": 9.1,
+      "degrees": [
+        "BA LLB",
+        "LLM"
+      ]
+    },
+    {
+      "name": "Symbiosis Law School",
+      "location": "Pune, India",
+      "fields": [
+        "law"
+      ],
+      "type": "Private",
+      "annual_fee": 500000,
+      "currency": "INR",
+      "rating": 8.7,
+      "degrees": [
+        "BA LLB",
+        "LLM"
+      ]
+    },
+    {
+      "name": "VIT Vellore",
+      "location": "Vellore, India",
+      "fields": [
+        "software",
+        "ai",
+        "cybersecurity"
+      ],
+      "type": "Private",
+      "annual_fee": 190000,
+      "currency": "INR",
+      "rating": 8.8,
+      "degrees": [
+        "B.Tech",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "SRM Institute of Science and Technology",
+      "location": "Chennai, India",
+      "fields": [
+        "software",
+        "ai",
+        "cloud"
+      ],
+      "type": "Private",
+      "annual_fee": 250000,
+      "currency": "INR",
+      "rating": 8.2,
+      "degrees": [
+        "B.Tech",
+        "BCA",
+        "M.Tech"
+      ]
+    },
+    {
+      "name": "Lovely Professional University",
+      "location": "Jalandhar, India",
+      "fields": [
+        "software",
+        "ai",
+        "cloud",
+        "design"
+      ],
+      "type": "Private",
+      "annual_fee": 200000,
+      "currency": "INR",
+      "rating": 8.0,
+      "degrees": [
+        "B.Tech",
+        "BCA",
+        "B.Des"
+      ]
+    },
+    {
+      "name": "Shri Ram College of Commerce",
+      "location": "New Delhi, India",
+      "fields": [
+        "business",
+        "finance"
+      ],
+      "type": "Public",
+      "annual_fee": 30000,
+      "currency": "INR",
+      "rating": 9.5,
+      "degrees": [
+        "B.Com (Hons)",
+        "BA (Eco)"
+      ]
+    },
+    {
+      "name": "Hindu College",
+      "location": "New Delhi, India",
+      "fields": [
+        "arts",
+        "business",
+        "finance",
+        "science"
+      ],
+      "type": "Public",
+      "annual_fee": 30000,
+      "currency": "INR",
+      "rating": 9.3,
+      "degrees": [
+        "BA",
+        "B.Com",
+        "B.Sc"
+      ]
+    },
+    {
+      "name": "IIM Indore",
+      "location": "Indore, India",
+      "fields": [
+        "business",
+        "finance"
+      ],
+      "type": "Public",
+      "annual_fee": 700000,
+      "currency": "INR",
+      "rating": 9.1,
+      "degrees": [
+        "IPM",
+        "MBA"
+      ]
+    },
+    {
+      "name": "NMIMS",
+      "location": "Mumbai, India",
+      "fields": [
+        "business",
+        "finance",
+        "arts"
+      ],
+      "type": "Private",
+      "annual_fee": 500000,
+      "currency": "INR",
+      "rating": 8.8,
+      "degrees": [
+        "BBA",
+        "BMS",
+        "MBA"
+      ]
+    },
+    {
+      "name": "Symbiosis International University",
+      "location": "Pune, India",
+      "fields": [
+        "business",
+        "law"
+      ],
+      "type": "Private",
+      "annual_fee": 450000,
+      "currency": "INR",
+      "rating": 8.6,
+      "degrees": [
+        "BBA",
+        "BA LLB",
+        "MBA"
+      ]
+    },
+    {
+      "name": "National Institute of Design",
+      "location": "Ahmedabad, India",
+      "fields": [
+        "design"
+      ],
+      "type": "Public",
+      "annual_fee": 250000,
+      "currency": "INR",
+      "rating": 9.6,
+      "degrees": [
+        "B.Des",
+        "M.Des"
+      ]
+    },
+    {
+      "name": "Srishti Manipal Institute of Art, Design & Technology",
+      "location": "Bengaluru, India",
+      "fields": [
+        "design",
+        "animation"
+      ],
+      "type": "Private",
+      "annual_fee": 500000,
+      "currency": "INR",
+      "rating": 8.3,
+      "degrees": [
+        "B.Des",
+        "M.Des"
+      ]
+    },
+    {
+      "name": "Industrial Design Centre (IDC), IIT Bombay",
+      "location": "Mumbai, India",
+      "fields": [
+        "design",
+        "engineering"
+      ],
+      "type": "Public",
+      "annual_fee": 200000,
+      "currency": "INR",
+      "rating": 9.4,
+      "degrees": [
+        "B.Des",
+        "M.Des"
+      ]
+    },
+    {
+      "name": "NIFT New Delhi",
+      "location": "New Delhi, India",
+      "fields": [
+        "design"
+      ],
+      "type": "Public",
+      "annual_fee": 300000,
+      "currency": "INR",
+      "rating": 9.0,
+      "degrees": [
+        "B.Des",
+        "M.Des"
+      ]
+    },
+    {
+      "name": "Footwear Design & Development Institute (FDDI)",
+      "location": "Noida, India",
+      "fields": [
+        "design"
+      ],
+      "type": "Public",
+      "annual_fee": 150000,
+      "currency": "INR",
+      "rating": 8.5,
+      "degrees": [
+        "B.Des",
+        "MBA"
+      ]
+    },
+    {
+      "name": "National Defence Academy",
+      "location": "Pune, India",
+      "fields": [
+        "government"
+      ],
+      "type": "Public",
+      "annual_fee": 100000,
+      "currency": "INR",
+      "rating": 9.2,
+      "degrees": [
+        "B.Sc / B.Tech via NDA"
+      ]
+    },
+    {
+      "name": "Indira Gandhi Rashtriya Uran Akademi (IGRUA)",
+      "location": "Rae Bareli, India",
+      "fields": [
+        "aviation"
+      ],
+      "type": "Public",
+      "annual_fee": 2500000,
+      "currency": "INR",
+      "rating": 8.9,
+      "degrees": [
+        "CPL",
+        "B.Sc. Aviation"
+      ]
+    },
+    {
+      "name": "CAE Gondia (National Flying Training Institute)",
+      "location": "Gondia, India",
+      "fields": [
+        "aviation"
+      ],
+      "type": "Private",
+      "annual_fee": 4200000,
+      "currency": "INR",
+      "rating": 8.7,
+      "degrees": [
+        "CPL",
+        "Type Rating"
+      ]
+    },
+    {
+      "name": "Bombay Flying Club",
+      "location": "Mumbai, India",
+      "fields": [
+        "aviation"
+      ],
+      "type": "Private",
+      "annual_fee": 3800000,
+      "currency": "INR",
+      "rating": 8.0,
+      "degrees": [
+        "CPL"
+      ]
+    },
+    {
+      "name": "Rajiv Gandhi Aviation Academy",
+      "location": "Hyderabad, India",
+      "fields": [
+        "aviation"
+      ],
+      "type": "Private",
+      "annual_fee": 3500000,
+      "currency": "INR",
+      "rating": 8.2,
+      "degrees": [
+        "CPL",
+        "ATPL"
+      ]
+    },
+    {
+      "name": "Hindustan Institute of Engineering Technology (Aviation)",
+      "location": "Chennai, India",
+      "fields": [
+        "aviation",
+        "engineering"
+      ],
+      "type": "Private",
+      "annual_fee": 2800000,
+      "currency": "INR",
+      "rating": 8.1,
+      "degrees": [
+        "B.Sc. Aviation",
+        "CPL"
+      ]
+    },
+    {
+      "name": "Indira Gandhi Institute of Aeronautics",
+      "location": "Coimbatore, India",
+      "fields": [
+        "aviation"
+      ],
+      "type": "Private",
+      "annual_fee": 3000000,
+      "currency": "INR",
+      "rating": 7.9,
+      "degrees": [
+        "B.Sc. Aviation",
+        "CPL"
+      ]
+    },
+    {
+      "name": "University of Delhi (B.El.Ed / B.Ed)",
+      "location": "New Delhi, India",
+      "fields": [
+        "education",
+        "arts"
+      ],
+      "type": "Public",
+      "annual_fee": 20000,
+      "currency": "INR",
+      "rating": 9.0,
+      "degrees": [
+        "B.El.Ed",
+        "B.Ed",
+        "MA"
+      ]
+    },
+    {
+      "name": "IGNOU (B.Ed)",
+      "location": "New Delhi, India",
+      "fields": [
+        "education",
+        "arts"
+      ],
+      "type": "Public",
+      "annual_fee": 25000,
+      "currency": "INR",
+      "rating": 8.6,
+      "degrees": [
+        "B.Ed",
+        "M.Ed"
+      ]
+    },
+    {
+      "name": "Jamia Millia Islamia (B.Ed)",
+      "location": "New Delhi, India",
+      "fields": [
+        "education",
+        "arts"
+      ],
+      "type": "Public",
+      "annual_fee": 40000,
+      "currency": "INR",
+      "rating": 8.7,
+      "degrees": [
+        "B.Ed",
+        "M.Ed"
+      ]
+    },
+    {
+      "name": "Lady Irwin College (B.El.Ed)",
+      "location": "New Delhi, India",
+      "fields": [
+        "education",
+        "arts"
+      ],
+      "type": "Public",
+      "annual_fee": 30000,
+      "currency": "INR",
+      "rating": 8.8,
+      "degrees": [
+        "B.El.Ed"
+      ]
+    },
+    {
+      "name": "Christ University (B.Ed)",
+      "location": "Bengaluru, India",
+      "fields": [
+        "education",
+        "arts"
+      ],
+      "type": "Private",
+      "annual_fee": 120000,
+      "currency": "INR",
+      "rating": 8.4,
+      "degrees": [
+        "B.Ed",
+        "M.Ed"
+      ]
+    },
+    {
+      "name": "Amity University (B.Ed)",
+      "location": "Noida, India",
+      "fields": [
+        "education",
+        "arts"
+      ],
+      "type": "Private",
+      "annual_fee": 150000,
+      "currency": "INR",
+      "rating": 8.0,
+      "degrees": [
+        "B.Ed",
+        "M.Ed"
+      ]
+    },
+    {
+      "name": "Fergusson College",
+      "location": "Pune, India",
+      "fields": [
+        "arts",
+        "government",
+        "science"
+      ],
+      "type": "Public",
+      "annual_fee": 40000,
+      "currency": "INR",
+      "rating": 8.6,
+      "degrees": [
+        "BA",
+        "B.Sc"
+      ]
+    },
+    {
+      "name": "Hansraj College",
+      "location": "New Delhi, India",
+      "fields": [
+        "arts",
+        "government",
+        "science"
+      ],
+      "type": "Public",
+      "annual_fee": 25000,
+      "currency": "INR",
+      "rating": 8.8,
+      "degrees": [
+        "BA",
+        "B.Sc"
+      ]
+    },
+    {
+      "name": "Lady Shri Ram College for Women",
+      "location": "New Delhi, India",
+      "fields": [
+        "arts",
+        "government",
+        "business"
+      ],
+      "type": "Public",
+      "annual_fee": 30000,
+      "currency": "INR",
+      "rating": 8.9,
+      "degrees": [
+        "BA",
+        "B.Com"
+      ]
+    }
+  ],
+  "scholarships": [
+    {
+      "name": "Central Sector Scheme of Scholarships",
+      "field": "all",
+      "eligibility": "Class 12 marks above 80%, family income under 4.5L",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://scholarships.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "AICTE Pragati Scholarship (Girls)",
+      "field": "engineering",
+      "eligibility": "Girls in technical diploma/degree, income under 8L",
+      "amount": "30,000 INR/year",
+      "link": "https://www.aicte-india.org",
+      "category": "National"
+    },
+    {
+      "name": "AICTE Saksham Scholarship",
+      "field": "engineering",
+      "eligibility": "Students with disability in technical courses",
+      "amount": "30,000 INR/year",
+      "link": "https://www.aicte-india.org",
+      "category": "National"
+    },
+    {
+      "name": "INSPIRE Scholarship (DST)",
+      "field": "science",
+      "eligibility": "Top 1% in class 12 science stream boards",
+      "amount": "80,000 INR/year + research",
+      "link": "https://www.online-inspire.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "National Means cum Merit Scholarship",
+      "field": "all",
+      "eligibility": "Class 8+, income under 1.5L",
+      "amount": "12,000 INR/year",
+      "link": "https://scholarships.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "PM YASASVI Scholarship",
+      "field": "all",
+      "eligibility": "OBC/EBC/DNT category students",
+      "amount": "Up to 1.25L/year",
+      "link": "https://scholarships.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "Reliance Foundation Scholarship",
+      "field": "all",
+      "eligibility": "Class 12 and UG, merit-based",
+      "amount": "Up to 2L/year",
+      "link": "https://www.reliancefoundation.org",
+      "category": "Private"
+    },
+    {
+      "name": "Tata Scholarship for UG (Cornell)",
+      "field": "all",
+      "eligibility": "Indian students admitted to Cornell, financial need",
+      "amount": "Full tuition (study abroad)",
+      "link": "https://www.cornell.edu",
+      "category": "International"
+    },
+    {
+      "name": "Chevening Scholarship (UK)",
+      "field": "business",
+      "eligibility": "Graduates with 2+ years work experience",
+      "amount": "Full tuition + living (UK)",
+      "link": "https://www.chevening.org",
+      "category": "International"
+    },
+    {
+      "name": "DAAD Scholarship (Germany)",
+      "field": "engineering",
+      "eligibility": "Graduate students to Germany",
+      "amount": "Full funding",
+      "link": "https://www.daad.de",
+      "category": "International"
+    },
+    {
+      "name": "Knight-Hennessy Scholarship (Stanford)",
+      "field": "software",
+      "eligibility": "Graduate students to Stanford",
+      "amount": "Full funding",
+      "link": "https://knight-hennessy.stanford.edu",
+      "category": "International"
+    },
+    {
+      "name": "National Scholarship for Higher Education (NSP)",
+      "field": "all",
+      "eligibility": "UG/PG students, income based",
+      "amount": "Variable",
+      "link": "https://scholarships.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "L'Oréal UNESCO For Women in Science",
+      "field": "science",
+      "eligibility": "Women pursuing science research",
+      "amount": "Up to 15,000 EUR",
+      "link": "https://www.forwomeninscience.com",
+      "category": "International"
+    },
+    {
+      "name": "NIFT Scholarship",
+      "field": "design",
+      "eligibility": "Merit + means for design students",
+      "amount": "Up to 100% tuition",
+      "link": "https://www.nift.ac.in",
+      "category": "National"
+    },
+    {
+      "name": "National Law Scholarship (NLSIU)",
+      "field": "law",
+      "eligibility": "Merit-based at NLSIU",
+      "amount": "Tuition waiver",
+      "link": "https://www.nls.ac.in",
+      "category": "Private"
+    },
+    {
+      "name": "UGC Post-Matric Scholarship",
+      "field": "all",
+      "category": "National",
+      "eligibility": "SC/ST/OBC students, income based",
+      "amount": "Variable",
+      "link": "https://scholarships.gov.in"
+    },
+    {
+      "name": "PG Indira Gandhi Scholarship (Girls)",
+      "field": "all",
+      "category": "National",
+      "eligibility": "Girls in PG courses, 55%+ marks",
+      "amount": "36,200 INR/year",
+      "link": "https://www.ugc.gov.in"
+    },
+    {
+      "name": "AICTE Swanath Scholarship (Transgender)",
+      "field": "engineering",
+      "category": "National",
+      "eligibility": "Transgender students in technical courses",
+      "amount": "30,000 INR/year",
+      "link": "https://www.aicte-india.org"
+    },
+    {
+      "name": "Karnataka Vidyasiri Scholarship",
+      "field": "all",
+      "category": "State",
+      "eligibility": "Karnataka students, income under 2.5L (SC/ST/Cat I)",
+      "amount": "Up to 15,000 INR/year",
+      "link": "https://scholarships.gov.in"
+    },
+    {
+      "name": "Chief Minister's Merit Scholarship (Karnataka)",
+      "field": "all",
+      "category": "State",
+      "eligibility": "Karnataka students in professional courses",
+      "amount": "Variable",
+      "link": "https://scholarships.gov.in"
+    },
+    {
+      "name": "Tamil Nadu Post-Matric Scholarship",
+      "field": "all",
+      "category": "State",
+      "eligibility": "TN students, BC/MBC/SC/ST, income based",
+      "amount": "Variable",
+      "link": "https://scholarships.gov.in"
+    },
+    {
+      "name": "Maharashtra State Scholarship",
+      "field": "all",
+      "category": "State",
+      "eligibility": "Maharashtra students, open merit",
+      "amount": "Variable",
+      "link": "https://scholarships.gov.in"
+    },
+    {
+      "name": "Uttar Pradesh Post-Matric Scholarship",
+      "field": "all",
+      "category": "State",
+      "eligibility": "UP students, SC/ST/OBC, income based",
+      "amount": "Variable",
+      "link": "https://scholarships.gov.in"
+    },
+    {
+      "name": "Kerala Higher Education Scholarship",
+      "field": "all",
+      "category": "State",
+      "eligibility": "Kerala students, merit + means",
+      "amount": "Up to 10,000 INR/year",
+      "link": "https://scholarships.gov.in"
+    },
+    {
+      "name": "Rajasthan Post-Matric Scholarship",
+      "field": "all",
+      "category": "State",
+      "eligibility": "Rajasthan students, income based",
+      "amount": "Variable",
+      "link": "https://scholarships.gov.in"
+    },
+    {
+      "name": "Delhi Government Merit Scholarship",
+      "field": "all",
+      "category": "State",
+      "eligibility": "Delhi students, 60%+ in class 12, income under 2L",
+      "amount": "Up to 12,000 INR/year",
+      "link": "https://scholarships.gov.in"
+    },
+    {
+      "name": "Gujarat Post-Matric Scholarship",
+      "field": "all",
+      "category": "State",
+      "eligibility": "Gujarat students, SC/ST/OBC, income based",
+      "amount": "Variable",
+      "link": "https://scholarships.gov.in"
+    },
+    {
+      "name": "West Bengal Post-Matric Scholarship",
+      "field": "all",
+      "category": "State",
+      "eligibility": "WB students, income under 2.5L",
+      "amount": "Variable",
+      "link": "https://scholarships.gov.in"
+    },
+    {
+      "name": "Aditya Birla Scholarship",
+      "field": "business",
+      "category": "Private",
+      "eligibility": "Merit at IIMs and top B-schools",
+      "amount": "Up to 1.8L/year",
+      "link": "https://www.adityabirla.com"
+    },
+    {
+      "name": "Vedanta Scholarship for Higher Education",
+      "field": "all",
+      "category": "Private",
+      "eligibility": "Students from mining districts, merit",
+      "amount": "Up to 1L/year",
+      "link": "https://www.vedantalimited.com"
+    },
+    {
+      "name": "Tata Building India School Scholarship",
+      "field": "all",
+      "category": "Private",
+      "eligibility": "Class 6-12 students, merit-based",
+      "amount": "Up to 5,000 INR/year",
+      "link": "https://www.tata.com"
+    },
+    {
+      "name": "JN Tata Endowment",
+      "field": "all",
+      "category": "Private",
+      "eligibility": "Indians pursuing higher studies abroad",
+      "amount": "Loan scholarship up to 10L",
+      "link": "https://www.jntataendowment.org"
+    },
+    {
+      "name": "Bharti Airtel Scholarship",
+      "field": "all",
+      "category": "Private",
+      "eligibility": "Merit + need for school/college students",
+      "amount": "Variable",
+      "link": "https://www.airtel.in"
+    },
+    {
+      "name": "RISE by Mukesh Ambani Scholarship",
+      "field": "all",
+      "category": "Private",
+      "eligibility": "Girls in professional courses",
+      "amount": "Up to 1.2L/year",
+      "link": "https://www.ril.com"
+    },
+    {
+      "name": "Kotak K-Edge Scholarship",
+      "field": "all",
+      "category": "Private",
+      "eligibility": "Class 8-12 and UG, need-based",
+      "amount": "Up to 1.5L",
+      "link": "https://www.kotak.com"
+    },
+    {
+      "name": "Fulbright Scholarship",
+      "field": "all",
+      "category": "International",
+      "eligibility": "Graduate students/researchers to USA",
+      "amount": "Full funding",
+      "link": "https://www.usief.org.in"
+    },
+    {
+      "name": "Rhodes Scholarship (Oxford)",
+      "field": "all",
+      "category": "International",
+      "eligibility": "Outstanding graduates to Oxford",
+      "amount": "Full funding",
+      "link": "https://www.rhodeshouse.ox.ac.uk"
+    },
+    {
+      "name": "Commonwealth Scholarship",
+      "field": "all",
+      "category": "International",
+      "eligibility": "Graduate study in UK",
+      "amount": "Full funding",
+      "link": "https://cscuk.fcdo.gov.uk"
+    },
+    {
+      "name": "Gates Cambridge Scholarship",
+      "field": "all",
+      "category": "International",
+      "eligibility": "Outstanding graduates to Cambridge",
+      "amount": "Full funding",
+      "link": "https://www.gatescambridge.org"
+    },
+    {
+      "name": "Erasmus Mundus Joint Masters",
+      "field": "all",
+      "category": "International",
+      "eligibility": "Graduates, multiple European unis",
+      "amount": "Full funding",
+      "link": "https://erasmus-plus.ec.europa.eu"
+    },
+    {
+      "name": "AICTE PG Scholarship (GATE)",
+      "field": "engineering",
+      "eligibility": "GATE-qualified postgraduate students in engineering",
+      "amount": "31,000 INR/month (approx)",
+      "link": "https://www.aicte-india.org",
+      "category": "National"
+    },
+    {
+      "name": "KVPY (Kishore Vaigyanik Protsahan Yojana)",
+      "field": "science",
+      "eligibility": "Class 11/12 students with strong science scores",
+      "amount": "5,000-8,000 INR/month fellowship",
+      "link": "https://www.kvpy.org.in",
+      "category": "National"
+    },
+    {
+      "name": "CBSE Merit Scholarship",
+      "field": "all",
+      "eligibility": "CBSE board toppers in Class 10/12, family income under 4.5L",
+      "amount": "500 INR/month",
+      "link": "https://www.cbse.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "UGC NET JRF",
+      "field": "all",
+      "eligibility": "Qualify UGC-NET for PhD or lectureship",
+      "amount": "37,000 INR/month fellowship",
+      "link": "https://ugcnet.nta.nic.in",
+      "category": "National"
+    },
+    {
+      "name": "National Talent Search Examination (NTSE)",
+      "field": "all",
+      "eligibility": "Class 10 students, mental ability + scholastic test",
+      "amount": "1,250 INR/month (Class 11-12)",
+      "link": "https://ncert.nic.in",
+      "category": "National"
+    },
+    {
+      "name": "Prime Minister's Research Fellowship (PMRF)",
+      "field": "engineering",
+      "eligibility": "B.Tech/M.Tech graduates pursuing PhD",
+      "amount": "70,000-80,000 INR/month",
+      "link": "https://pmrf.in",
+      "category": "National"
+    },
+    {
+      "name": "INSPIRE Fellowship (DST)",
+      "field": "science",
+      "eligibility": "B.Sc/M.Sc students on research track",
+      "amount": "Stipend + research grant",
+      "link": "https://www.inspire-dst.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "National Fellowship for OBC Students",
+      "field": "all",
+      "eligibility": "OBC students for higher education",
+      "amount": "Full tuition + monthly stipend",
+      "link": "https://www.ugc.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "National Fellowship for Persons with Disabilities",
+      "field": "all",
+      "eligibility": "Students with disability pursuing research",
+      "amount": "Stipend + contingency grant",
+      "link": "https://www.ugc.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "AICTE Doctoral Fellowship",
+      "field": "engineering",
+      "eligibility": "PhD in engineering/technology (AICTE)",
+      "amount": "Stipend + contingency",
+      "link": "https://www.aicte-india.org",
+      "category": "National"
+    },
+    {
+      "name": "Ministry of Tribal Affairs Central Scholarship",
+      "field": "all",
+      "eligibility": "ST students for higher education",
+      "amount": "Full fee + stipend",
+      "link": "https://tribal.nic.in",
+      "category": "National"
+    },
+    {
+      "name": "NMDFC Scholarship (Minority Affairs)",
+      "field": "all",
+      "eligibility": "Minority community students, income under 2.5L",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://www.minorityaffairs.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "ICMR Junior Research Fellowship",
+      "field": "medical",
+      "eligibility": "Medical/science graduates for research",
+      "amount": "Stipend + contingency",
+      "link": "https://www.icmr.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "ICSSR Doctoral Fellowship",
+      "field": "arts",
+      "eligibility": "Social science PhD students",
+      "amount": "Stipend + contingency",
+      "link": "https://icssr.org",
+      "category": "National"
+    },
+    {
+      "name": "CCRT Talent Search Scholarship",
+      "field": "arts",
+      "eligibility": "Young talents in arts and culture",
+      "amount": "Up to 1,500 INR/month",
+      "link": "https://ccrtindia.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "ICAI Merit-cum-Means Scholarship",
+      "field": "finance",
+      "eligibility": "CA Foundation students in need",
+      "amount": "Fee support",
+      "link": "https://www.icai.org",
+      "category": "National"
+    },
+    {
+      "name": "Dr. Ambedkar Post-Matric Scholarship",
+      "field": "all",
+      "eligibility": "SC students for higher education",
+      "amount": "Full fee + stipend",
+      "link": "https://socialjustice.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "Andhra Pradesh Post-Matric Scholarship",
+      "field": "all",
+      "eligibility": "Resident students of AP in higher education",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://www.nsp.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Telangana Post-Matric Scholarship",
+      "field": "all",
+      "eligibility": "Resident students of Telangana in higher education",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://www.nsp.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Madhya Pradesh Post-Matric Scholarship",
+      "field": "all",
+      "eligibility": "Resident students of MP in higher education",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://scholarshipportal.mp.nic.in",
+      "category": "State"
+    },
+    {
+      "name": "Bihar Post-Matric Scholarship",
+      "field": "all",
+      "eligibility": "Resident students of Bihar in higher education",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://www.nsp.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Assam Post-Matric Scholarship",
+      "field": "all",
+      "eligibility": "Resident students of Assam in higher education",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://www.nsp.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Punjab Post-Matric Scholarship",
+      "field": "all",
+      "eligibility": "Resident students of Punjab in higher education",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://www.nsp.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Haryana Post-Matric Scholarship",
+      "field": "all",
+      "eligibility": "Resident students of Haryana in higher education",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://www.nsp.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Odisha Post-Matric Scholarship",
+      "field": "all",
+      "eligibility": "Resident students of Odisha in higher education",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://www.nsp.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Chhattisgarh Post-Matric Scholarship",
+      "field": "all",
+      "eligibility": "Resident students of Chhattisgarh in higher education",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://www.nsp.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Jharkhand Post-Matric Scholarship",
+      "field": "all",
+      "eligibility": "Resident students of Jharkhand in higher education",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://www.nsp.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Goa Higher Education Scholarship",
+      "field": "all",
+      "eligibility": "Resident students of Goa in higher education",
+      "amount": "Up to 15,000 INR/year",
+      "link": "https://www.nsp.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Himachal Pradesh Medhavi Chhattar Yojana",
+      "field": "all",
+      "eligibility": "Meritorious students of Himachal Pradesh",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://himkosh.hp.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Swami Vivekananda Scholarship (MP)",
+      "field": "all",
+      "eligibility": "Merit-cum-means students of Madhya Pradesh",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://scholarshipportal.mp.nic.in",
+      "category": "State"
+    },
+    {
+      "name": "Google Women Techmakers Scholarship",
+      "field": "software",
+      "eligibility": "Women in CS/engineering with leadership",
+      "amount": "5,000 USD + retreat",
+      "link": "https://www.womentechmakers.com",
+      "category": "Private"
+    },
+    {
+      "name": "Grace Hopper Celebration Scholarship (AnitaB)",
+      "field": "software",
+      "eligibility": "Women in tech attending GHC",
+      "amount": "Conference + travel grant",
+      "link": "https://ghc.anitab.org",
+      "category": "Private"
+    },
+    {
+      "name": "Adobe Women-in-Technology Scholarship",
+      "field": "ai",
+      "eligibility": "Female students in computing/engineering",
+      "amount": "Up to 10,000 USD",
+      "link": "https://research.adobe.com/scholarship",
+      "category": "Private"
+    },
+    {
+      "name": "Infosys Foundation Scholarships",
+      "field": "all",
+      "eligibility": "Merit-cum-means, underprivileged students",
+      "amount": "Up to 100% of fees",
+      "link": "https://www.infosys.com",
+      "category": "Private"
+    },
+    {
+      "name": "ICICI Foundation for Inclusive Growth",
+      "field": "all",
+      "eligibility": "Students from rural/low-income families",
+      "amount": "Up to 50,000 INR/year",
+      "link": "https://www.icicifoundation.org",
+      "category": "Private"
+    },
+    {
+      "name": "HDFC Bank Parivartan ECS Scholarship",
+      "field": "all",
+      "eligibility": "Class 11-12 / UG students, income under 2.5L",
+      "amount": "Up to 25,000 INR/year",
+      "link": "https://www.hdfcbank.com",
+      "category": "Private"
+    },
+    {
+      "name": "Axis Bank Foundation Scholarship",
+      "field": "all",
+      "eligibility": "Meritorious students with financial need",
+      "amount": "Fee support",
+      "link": "https://www.axisbankfoundation.org",
+      "category": "Private"
+    },
+    {
+      "name": "Sitaram Jindal Foundation Scholarship",
+      "field": "all",
+      "eligibility": "Meritorious students, income under 1.5L",
+      "amount": "Up to 15,000 INR/year",
+      "link": "https://www.sitaramjindalfoundation.org",
+      "category": "Private"
+    },
+    {
+      "name": "Lady Meherbai D. Tata Scholarship",
+      "field": "all",
+      "eligibility": "Indian women for higher studies abroad",
+      "amount": "Varies",
+      "link": "https://www.dorabjitatatrust.org",
+      "category": "Private"
+    },
+    {
+      "name": "K.C. Mahindra Education Trust Scholarship",
+      "field": "engineering",
+      "eligibility": "Merit-cum-need for engineering/tech",
+      "amount": "Up to 1L INR/year",
+      "link": "https://www.kcmahindra.org",
+      "category": "Private"
+    },
+    {
+      "name": "L&T Engineering Scholarships",
+      "field": "engineering",
+      "eligibility": "Engineering students in final years",
+      "amount": "Up to 75,000 INR",
+      "link": "https://www.larsentoubro.com",
+      "category": "Private"
+    },
+    {
+      "name": "(ISC)² Women in Cybersecurity Scholarship",
+      "field": "cybersecurity",
+      "eligibility": "Women pursuing cybersecurity degrees",
+      "amount": "Up to 5,000 USD",
+      "link": "https://www.isc2.org",
+      "category": "Private"
+    },
+    {
+      "name": "EC-Council CyberScholarship",
+      "field": "cybersecurity",
+      "eligibility": "Students pursuing cybersecurity education",
+      "amount": "Free training + cert exam",
+      "link": "https://www.eccouncil.org",
+      "category": "Private"
+    },
+    {
+      "name": "Microsoft Research PhD Fellowship",
+      "field": "ai",
+      "eligibility": "PhD students in computing research",
+      "amount": "Tuition + stipend",
+      "link": "https://www.microsoft.com",
+      "category": "Private"
+    },
+    {
+      "name": "Wipro Scholars Programme",
+      "field": "software",
+      "eligibility": "Meritorious engineering students",
+      "amount": "Up to 90% fee support",
+      "link": "https://www.wipro.com",
+      "category": "Private"
+    },
+    {
+      "name": "Lady Tata Memorial Trust Scholarship",
+      "field": "medical",
+      "eligibility": "Research in blood-related diseases",
+      "amount": "Varies",
+      "link": "https://www.ladytatatrust.org",
+      "category": "Private"
+    },
+    {
+      "name": "Toonz Animation Academy Scholarship",
+      "field": "animation",
+      "eligibility": "Animation course aspirants",
+      "amount": "Up to 50% fee waiver",
+      "link": "https://www.toonz.co",
+      "category": "Private"
+    },
+    {
+      "name": "AWS Educate Cloud Scholarship",
+      "field": "cloud",
+      "eligibility": "Students learning AWS cloud fundamentals",
+      "amount": "Free learning credits + courses",
+      "link": "https://aws.amazon.com/education/awseducate",
+      "category": "Private"
+    },
+    {
+      "name": "Australia Awards Scholarship",
+      "field": "all",
+      "eligibility": "Study in Australia, return to home country",
+      "amount": "Full tuition + living",
+      "link": "https://www.australiaawards.gov.au",
+      "category": "International"
+    },
+    {
+      "name": "MEXT Scholarship (Japan)",
+      "field": "all",
+      "eligibility": "Japanese government scholarship for UG/PG",
+      "amount": "Tuition + stipend + airfare",
+      "link": "https://www.studyinjapan.go.jp",
+      "category": "International"
+    },
+    {
+      "name": "New Zealand Scholarships",
+      "field": "all",
+      "eligibility": "Full tertiary study in New Zealand",
+      "amount": "Tuition + stipend",
+      "link": "https://www.nzscholarships.com",
+      "category": "International"
+    },
+    {
+      "name": "Clarendon Fund (Oxford)",
+      "field": "all",
+      "eligibility": "Graduate study at Oxford",
+      "amount": "Full tuition + stipend",
+      "link": "https://www.ox.ac.uk/clarendon",
+      "category": "International"
+    },
+    {
+      "name": "ETH Zurich Excellence Scholarship",
+      "field": "science",
+      "eligibility": "Outstanding students at ETH Zurich",
+      "amount": "CHF 11,000/year + fee waiver",
+      "link": "https://ethz.ch",
+      "category": "International"
+    },
+    {
+      "name": "TU Delft Excellence Scholarship",
+      "field": "engineering",
+      "eligibility": "Non-EU students at TU Delft",
+      "amount": "Full or partial tuition",
+      "link": "https://www.tudelft.nl",
+      "category": "International"
+    },
+    {
+      "name": "KAIST Undergraduate Scholarship",
+      "field": "engineering",
+      "eligibility": "International students at KAIST",
+      "amount": "Tuition + living allowance",
+      "link": "https://www.kaist.ac.kr",
+      "category": "International"
+    },
+    {
+      "name": "Swiss Government Excellence Scholarship",
+      "field": "all",
+      "eligibility": "Postgraduate researchers and scholars",
+      "amount": "Monthly stipend + costs",
+      "link": "https://www.sbfi.admin.ch",
+      "category": "International"
+    },
+    {
+      "name": "Orange Tulip Scholarship",
+      "field": "all",
+      "eligibility": "Students studying in the Netherlands",
+      "amount": "Varies by institution",
+      "link": "https://www.orangetulip.nl",
+      "category": "International"
+    },
+    {
+      "name": "Aga Khan Foundation International Scholarship",
+      "field": "all",
+      "eligibility": "Postgraduate students in need",
+      "amount": "Loan-grant combination",
+      "link": "https://www.akdn.org",
+      "category": "International"
+    },
+    {
+      "name": "CFA Institute Access Scholarship",
+      "field": "finance",
+      "eligibility": "CFA candidates in financial need",
+      "amount": "Reduced exam fee",
+      "link": "https://www.cfainstitute.org",
+      "category": "International"
+    },
+    {
+      "name": "Society of Women Engineers (SWE) Scholarships",
+      "field": "engineering",
+      "eligibility": "Women in engineering",
+      "amount": "Up to 15,000 USD",
+      "link": "https://swe.org",
+      "category": "International"
+    },
+    {
+      "name": "Vanier Canada Graduate Scholarship",
+      "field": "science",
+      "eligibility": "PhD students at Canadian universities",
+      "amount": "50,000 CAD/year for 3 years",
+      "link": "https://vanier.gc.ca",
+      "category": "International"
+    },
+    {
+      "name": "D&AD New Blood Awards",
+      "field": "design",
+      "eligibility": "Young creatives worldwide",
+      "amount": "Global placement + prizes",
+      "link": "https://www.dandad.org",
+      "category": "International"
+    },
+    {
+      "name": "IGRUA Merit Scholarship",
+      "field": "aviation",
+      "eligibility": "Merit-based fee concession at IGRUA",
+      "amount": "Up to 50% fee concession",
+      "link": "https://www.igrua.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "CAE Aviation Training Scholarship",
+      "field": "aviation",
+      "eligibility": "Cadet pilot trainees at CAE Gondia",
+      "amount": "Partial training fee support",
+      "link": "https://www.caegondia.com",
+      "category": "Private"
+    },
+    {
+      "name": "ICAO Women in Aviation Training Scholarships",
+      "field": "aviation",
+      "eligibility": "Women pursuing pilot training",
+      "amount": "Training + licensing support",
+      "link": "https://www.icao.int",
+      "category": "International"
+    },
+    {
+      "name": "Women in Aviation International (WAI) Scholarships",
+      "field": "aviation",
+      "eligibility": "Women pursuing aviation careers",
+      "amount": "Up to full training support",
+      "link": "https://www.wai.org",
+      "category": "International"
+    },
+    {
+      "name": "Bombay Flying Club Training Assistance",
+      "field": "aviation",
+      "eligibility": "Cadets at Bombay Flying Club with financial need",
+      "amount": "Fee assistance",
+      "link": "https://www.bombayflyingclub.com",
+      "category": "Private"
+    },
+    {
+      "name": "National Foundation for Teachers' Welfare (NFTW) Scholarship",
+      "field": "education",
+      "eligibility": "Children of school teachers",
+      "amount": "Up to 20,000 INR/year",
+      "link": "https://www.nftw.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "B.Ed Post-Matric Scholarship (NSP)",
+      "field": "education",
+      "eligibility": "SC/ST/OBC students pursuing B.Ed",
+      "amount": "Full fee + stipend",
+      "link": "https://www.nsp.gov.in",
+      "category": "National"
+    },
+    {
+      "name": "Teach For India Fellowship",
+      "field": "education",
+      "eligibility": "College graduates committed to teaching for 2 years",
+      "amount": "Stipend + training",
+      "link": "https://www.teachforindia.org",
+      "category": "Private"
+    },
+    {
+      "name": "Azim Premji University Education Fellowship",
+      "field": "education",
+      "eligibility": "Aspirants in education and teaching",
+      "amount": "Fellowship + mentorship",
+      "link": "https://azimpremjiuniversity.edu.in",
+      "category": "Private"
+    },
+    {
+      "name": "Commonwealth Master's Scholarships (Education)",
+      "field": "education",
+      "eligibility": "Graduates for teacher education in the UK",
+      "amount": "Full tuition + living",
+      "link": "https://cscuk.fcdo.gov.uk",
+      "category": "International"
+    },
+    {
+      "name": "Delhi CM Civil Services Aspirant Scheme",
+      "field": "government",
+      "eligibility": "UPSC aspirants residing in Delhi",
+      "amount": "Coaching fee reimbursement",
+      "link": "https://delhi.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Uttar Pradesh Civil Services Preparatory Scholarship",
+      "field": "government",
+      "eligibility": "UPSC/State PSC aspirants of Uttar Pradesh",
+      "amount": "Up to 50,000 INR",
+      "link": "https://up.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Bihar Civil Services Aspirant Scheme",
+      "field": "government",
+      "eligibility": "UPSC/State PSC aspirants of Bihar",
+      "amount": "Coaching support",
+      "link": "https://state.bihar.gov.in",
+      "category": "State"
+    },
+    {
+      "name": "Rajasthan CM UPSC Coaching Scheme",
+      "field": "government",
+      "eligibility": "Civil services aspirants of Rajasthan",
+      "amount": "Up to 100% coaching support",
+      "link": "https://rajasthan.gov.in",
+      "category": "State"
+    }
+  ],
+  "exams": [
+    {
+      "name": "JEE Main",
+      "month": "January / April",
+      "level": "Undergraduate (Engineering)",
+      "eligibility": "Class 12 (PCM)",
+      "info": "Gateway to NITs, IIITs and other Centrally Funded Technical Institutes."
+    },
+    {
+      "name": "JEE Advanced",
+      "month": "May",
+      "level": "Undergraduate (Engineering)",
+      "eligibility": "Top JEE Main rankers",
+      "info": "For admission to the 23 IITs across India."
+    },
+    {
+      "name": "NEET-UG",
+      "month": "May",
+      "level": "Undergraduate (Medical)",
+      "eligibility": "Class 12 (PCB)",
+      "info": "Single entrance for MBBS/BDS/AYUSH seats across the country."
+    },
+    {
+      "name": "KCET",
+      "month": "April / May",
+      "level": "Undergraduate (Engineering / Medical)",
+      "eligibility": "Karnataka students, Class 12",
+      "info": "Karnataka Common Entrance Test for government and private college seats."
+    },
+    {
+      "name": "COMEDK",
+      "month": "May",
+      "level": "Undergraduate (Engineering)",
+      "eligibility": "Class 12 (PCM)",
+      "info": "Consortium of private engineering colleges in Karnataka."
+    },
+    {
+      "name": "MHT CET",
+      "month": "April / May",
+      "level": "Undergraduate (Engineering / Pharmacy)",
+      "eligibility": "Maharashtra students, Class 12",
+      "info": "Maharashtra Common Entrance Test for technical courses."
+    },
+    {
+      "name": "WBJEE",
+      "month": "April",
+      "level": "Undergraduate (Engineering)",
+      "eligibility": "West Bengal / outside students, Class 12",
+      "info": "West Bengal Joint Entrance Examination."
+    },
+    {
+      "name": "TNEA",
+      "month": "May - July",
+      "level": "Undergraduate (Engineering)",
+      "eligibility": "Tamil Nadu students, Class 12",
+      "info": "Tamil Nadu Engineering Admissions for Anna University and affiliated colleges."
+    },
+    {
+      "name": "AP EAMCET",
+      "month": "May",
+      "level": "Undergraduate (Engineering / Agriculture)",
+      "eligibility": "Andhra Pradesh students, Class 12",
+      "info": "State entrance for engineering and agriculture seats in Andhra Pradesh."
+    },
+    {
+      "name": "TS EAMCET",
+      "month": "May",
+      "level": "Undergraduate (Engineering / Agriculture)",
+      "eligibility": "Telangana students, Class 12",
+      "info": "State entrance for engineering and agriculture seats in Telangana."
+    },
+    {
+      "name": "CUET",
+      "month": "May - June",
+      "level": "Undergraduate",
+      "eligibility": "Class 12 in any stream",
+      "info": "Common University Entrance Test for all Central Universities including DU."
+    },
+    {
+      "name": "CLAT",
+      "month": "December",
+      "level": "Undergraduate (Law)",
+      "eligibility": "Class 12 in any stream",
+      "info": "Entrance for the 22 National Law Universities (NLUs) and many private law schools."
+    },
+    {
+      "name": "AILET",
+      "month": "December",
+      "level": "Undergraduate / Postgraduate (Law)",
+      "eligibility": "Class 12 in any stream",
+      "info": "Entrance for National Law University, Delhi."
+    },
+    {
+      "name": "NIFT Entrance",
+      "month": "January",
+      "level": "Undergraduate (Design)",
+      "eligibility": "Class 12 in any stream",
+      "info": "For fashion design and management at all NIFT campuses."
+    },
+    {
+      "name": "NID DAT",
+      "month": "January",
+      "level": "Undergraduate (Design)",
+      "eligibility": "Class 12 in any stream",
+      "info": "Design Aptitude Test for National Institute of Design."
+    },
+    {
+      "name": "UCEED",
+      "month": "January",
+      "level": "Undergraduate (Design)",
+      "eligibility": "Class 12 (any stream)",
+      "info": "For B.Des programmes at IIT Bombay, IIT Delhi and other IITs."
+    },
+    {
+      "name": "NDA",
+      "month": "April / September",
+      "level": "Defence",
+      "eligibility": "Class 12, age 16.5-19.5",
+      "info": "National Defence Academy - join the Army, Navy or Air Force after Class 12."
+    },
+    {
+      "name": "CDS",
+      "month": "April / September",
+      "level": "Defence",
+      "eligibility": "Graduate, age 19-25",
+      "info": "Combined Defence Services for entry into the Indian Military Academy and other academies."
+    },
+    {
+      "name": "SSC CGL",
+      "month": "March - April",
+      "level": "Government Jobs",
+      "eligibility": "Graduate, age 18-32",
+      "info": "Staff Selection Commission Combined Graduate Level for Group B government jobs."
+    },
+    {
+      "name": "UPSC CSE",
+      "month": "May (Prelims) / August (Mains)",
+      "level": "Civil Services",
+      "eligibility": "Graduate, age 21-32",
+      "info": "The exam to become an IAS, IPS or IFS officer - the highest administrative service."
+    },
+    {
+      "name": "GATE",
+      "month": "February",
+      "level": "Postgraduate (Engineering)",
+      "eligibility": "Degree in Engineering / Science",
+      "info": "For M.Tech admissions and PSU recruitment across engineering disciplines."
+    },
+    {
+      "name": "CAT",
+      "month": "November",
+      "level": "MBA",
+      "eligibility": "Graduate, any stream",
+      "info": "Common Admission Test for the Indian Institutes of Management (IIMs)."
+    },
+    {
+      "name": "IBPS PO / SBI PO",
+      "month": "October - December",
+      "level": "Banking",
+      "eligibility": "Graduate, age 20-30",
+      "info": "Probationary Officer recruitment for public sector banks."
+    },
+    {
+      "name": "IPMAT",
+      "month": "May",
+      "level": "Undergraduate (Management)",
+      "eligibility": "Class 12 (any stream)",
+      "info": "For the 5-year Integrated Program in Management at IIM Indore and IIM Rohtak."
+    }
+  ]
+}

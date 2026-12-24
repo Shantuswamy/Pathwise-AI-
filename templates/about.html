@@ -1,0 +1,188 @@
+{% extends "base.html" %}
+{% block title %}AI Career — Discover Your Future{% endblock %}
+{% block content %}
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <video class="hero-video" autoplay muted loop playsinline
+         poster="https://images.unsplash.com/photo-1507608616759-54e48f2af287?q=80&w=1920&auto=format&fit=crop">
+    <source src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-inner">
+    <div class="hero-eyebrow hero-fade">AI Career Intelligence</div>
+    <h1 class="hero-title">
+      <span class="hero-fade">Careers</span>
+      <span class="hero-fade">Future</span>
+    </h1>
+
+    <div class="hero-bottom">
+      <div class="hero-sub hero-fade">
+        <h3>Discover Your Future Through AI</h3>
+        <p>Find the right career path based on your skills, interests, and ambitions.</p>
+      </div>
+      <div class="cta-row hero-fade">
+        <a href="{{ url_for('assessment') }}" class="btn btn-primary btn-lg glow">Begin Journey</a>
+        <a href="#platform" class="btn btn-ghost btn-lg">Explore Paths</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="section">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">The Platform</span>
+      <h2 class="section-title">A career plan, <em>written for you.</em></h2>
+      <p class="section-sub">AI Career is a smart career planning assistant for students. Tell it your interests, goals, budget, skills and study hours — it crafts a personalised roadmap with resources, colleges, scholarships and a realistic money plan.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3D LAB -->
+<section class="section sand" id="lab">
+  <div class="container">
+    <div class="ai-section">
+      <div class="ai-copy reveal">
+        <span class="eyebrow">04 — The 3D Lab</span>
+        <h2>Your future, <em>in motion</em></h2>
+        <p>Meet EMMA's 3D companion — a living model that makes planning feel like a game. It watches over your questions, reacts as you scroll, and brings the studio to life.</p>
+        <div class="cta-row" style="margin-top:2rem;">
+          <a href="#pro" class="btn btn-ghost">Enter the Studio</a>
+        </div>
+      </div>
+      <div class="spline-wrap reveal d1">
+        <canvas id="spline-landing" class="spline-canvas"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRO PROMO -->
+<section class="section" id="pro">
+  <div class="container">
+    <div class="cta-box reveal pro-promo">
+      <span class="cta-accent a"></span>
+      <span class="cta-accent b"></span>
+      <span class="eyebrow">PRO Studio</span>
+      <h2>Go <em>PRO</em></h2>
+      <p>Unlock the 3D studio, the EMMA mentor chat and unlimited roadmap refinement. Exclusive, cinematic, yours.</p>
+      {% if session.get('is_pro') %}
+        <a href="{{ url_for('pro') }}" class="btn btn-primary btn-lg glow">Enter Pro Studio</a>
+      {% else %}
+        <form method="POST" action="{{ url_for('upgrade') }}" style="display:inline-block;">
+          <button type="submit" class="btn btn-primary btn-lg glow">Unlock Pro Studio</button>
+        </form>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<!-- PLATFORM -->
+<section class="section cream" id="platform">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">01 — The Platform</span>
+      <h2 class="section-title">Intelligence, <em>editorially guided</em></h2>
+    </div>
+
+    <div class="grid">
+      <div class="card reveal">
+        <div class="card-media media-sand"><div class="zoom"><span class="media-num">01</span></div></div>
+        <div class="card-body">
+          <span class="card-num">How It Works</span>
+          <h3>From you, to a plan</h3>
+          <p>Create an account, fill in a simple assessment, and the engine matches your profile against curated fields, colleges and scholarships — then generates a step-by-step roadmap tuned to your pace and budget.</p>
+        </div>
+      </div>
+
+      <div class="card reveal d1">
+        <div class="card-media media-cream"><div class="zoom"><span class="media-num">02</span></div></div>
+        <div class="card-body">
+          <span class="card-num">What You Get</span>
+          <h3>Everything you need</h3>
+          <ul class="check-list">
+            <li>A personalised career roadmap with time estimates</li>
+            <li>Suggested careers and degrees for your field</li>
+            <li>Free &amp; paid learning resources</li>
+            <li>Colleges matched to your field and budget</li>
+            <li>Scholarships you can apply to right now</li>
+            <li>Budget breakdown and money-saving tips</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card reveal d2">
+        <div class="card-media media-ink"><div class="zoom"><span class="media-num">03</span></div></div>
+        <div class="card-body">
+          <span class="card-num">The Experience</span>
+          <h3>Quietly powerful</h3>
+          <p>A minimalist, editorial interface designed to feel calm and focused. No noise, no clutter — just your future, laid out with clarity. Every interaction is smooth, deliberate, and considered.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTELLIGENCE -->
+<section class="section sand" id="intelligence">
+  <div class="container">
+    <div class="ai-section">
+      <div class="ai-copy reveal">
+        <span class="eyebrow">02 — The Intelligence</span>
+        <h2>An engine that thinks in <em>roadmaps</em></h2>
+        <p>Tell the system your field, your hours, your budget and your dream goal. It analyses your skill match, paces a roadmap to your study rhythm, and maps colleges and funding to what you can truly afford.</p>
+        <div class="cta-row" style="margin-top:2rem;">
+          <a href="{{ url_for('assessment') }}" class="btn btn-primary">Begin Journey</a>
+        </div>
+      </div>
+      <div class="ai-panel reveal d1">
+        <span class="card-num">What You Receive</span>
+        <ul class="editorial-list">
+          <li><span class="num">01</span><span class="txt">A personalised career roadmap</span></li>
+          <li><span class="num">02</span><span class="txt">Suggested careers &amp; degrees</span></li>
+          <li><span class="num">03</span><span class="txt">Colleges matched to your budget</span></li>
+          <li><span class="num">04</span><span class="txt">Scholarships to apply today</span></li>
+          <li><span class="num">05</span><span class="txt">Budget plan &amp; money tips</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STACK -->
+<section class="section">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">03 — Built On</span>
+      <h2 class="section-title">The stack behind <em>the vision</em></h2>
+    </div>
+    <div class="card reveal" style="padding:2.6rem 2.8rem;">
+      <ul class="code-list">
+        <li><span class="code">Python / Flask</span> &mdash; web backend &amp; routing</li>
+        <li><span class="code">SQLite</span> &mdash; stores user accounts &amp; reports</li>
+        <li><span class="code">Rule-based engine</span> &mdash; the "AI brain" that builds roadmaps</li>
+        <li><span class="code">HTML + CSS + JS</span> &mdash; editorial frontend &amp; motion</li>
+        <li><span class="code">JSON datasets</span> &mdash; colleges &amp; scholarships data</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="cta-box reveal">
+      <span class="cta-accent a"></span>
+      <span class="cta-accent b"></span>
+      <span class="eyebrow">Begin</span>
+      <h2>Ready to find your future?</h2>
+      <p>Two minutes of answers. A lifetime of direction.</p>
+      <a href="{{ url_for('assessment') }}" class="btn btn-primary btn-lg">Begin Journey</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

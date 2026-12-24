@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}Assessment — AI Career{% endblock %}
+{% block content %}
+<section class="page-head center reveal">
+  <span class="eyebrow">Career Assessment</span>
+  <h1>Tell us about <span class="accent">you</span></h1>
+  <p class="lead">The more you share, the sharper your roadmap will be. Every answer feeds the intelligence.</p>
+</section>
+
+<form method="POST" action="{{ url_for('assessment') }}" class="form form-card" data-analyze>
+
+  <div class="reveal">
+    <h3>Basics</h3>
+    <div class="row">
+      <label>Age
+        <input type="number" name="age" min="10" max="40" placeholder="e.g. 17" required>
+      </label>
+      <label>Current education level
+        <select name="edu_level" required>
+          {% for key, label in edu_levels.items() %}
+            <option value="{{ key }}">{{ label }}</option>
+          {% endfor %}
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <div class="reveal d1">
+    <h3>Your interests &amp; goal</h3>
+    <label>What are you interested in? <span class="hint">(optional)</span>
+      <textarea name="interests" rows="2" placeholder="e.g. building apps, helping people, drawing, robots..."></textarea>
+    </label>
+    <label>What is your dream goal / career? <span class="hint">(optional)</span>
+      <textarea name="goal" rows="2" placeholder="e.g. become a software engineer at Google, open my own clinic..."></textarea>
+    </label>
+
+    <div class="row">
+      <label>Pick your field <span class="hint">(optional — auto-detect from above)</span>
+        <select name="field">
+          <option value="">Auto-detect</option>
+          {% for key, label in field_degrees.items() %}
+            <option value="{{ key }}">{{ label }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>How many hours can you study daily?
+        <input type="number" name="hours_per_day" min="0" max="16" step="0.5" placeholder="e.g. 3" required>
+      </label>
+    </div>
+  </div>
+
+  <div class="reveal d2">
+    <h3>Budget</h3>
+    <label>Annual education budget (INR)
+      <input type="number" name="annual_budget" min="0" step="10000" placeholder="e.g. 300000" required>
+    </label>
+    <p class="hint">Include everything: fees, coaching, living and materials.</p>
+  </div>
+
+  <div class="reveal d3">
+    <h3>Skills you already have</h3>
+    <div class="skill-grid">
+      {% for skill in unique_skills %}
+        <label class="chip">
+          <input type="checkbox" name="skills" value="{{ skill }}">
+          <span>{{ skill }}</span>
+        </label>
+      {% endfor %}
+    </div>
+  </div>
+
+  <button type="submit" class="btn btn-primary btn-block btn-lg">Generate My Roadmap</button>
+</form>
+{% endblock %}

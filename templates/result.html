@@ -1,0 +1,189 @@
+{% extends "base.html" %}
+{% block title %}Your Roadmap — AI Career{% endblock %}
+{% block content %}
+<section class="page-head center reveal">
+  <span class="eyebrow">Your personalised report</span>
+  <h1>Your path: <span class="accent">{{ report.field_label }}</span></h1>
+  <p class="lead">{{ report.intensity_msg }} &middot; Budget: {{ '{:,}'.format(report.annual_budget) }} INR/year</p>
+</section>
+
+<div class="score-strip">
+  <div class="score-item reveal">
+    <span class="score-value">{{ report.match_pct }}%</span>
+    <span class="score-label">Skill match</span>
+  </div>
+  <div class="score-item reveal d1">
+    <span class="score-value">{{ report.phases|length }}</span>
+    <span class="score-label">Roadmap phases</span>
+  </div>
+  <div class="score-item reveal d2">
+    <span class="score-value">{{ report.colleges|length }}</span>
+    <span class="score-label">Colleges in budget</span>
+  </div>
+  <div class="score-item reveal d3">
+    <span class="score-value">{{ report.scholarships|length }}</span>
+    <span class="score-label">Scholarships</span>
+  </div>
+</div>
+
+{% if report.suggestions %}
+<div class="notice reveal">
+  <strong>Note:</strong>
+  <ul>
+    {% for s in report.suggestions %}<li>{{ s }}</li>{% endfor %}
+  </ul>
+</div>
+{% endif %}
+
+{% if report.goal_validation %}
+<section class="card reveal" style="padding:1.6rem 2rem;">
+  <span class="card-num">Goal Alignment Check</span>
+  <h2>Validated against your goal</h2>
+  <ul class="check-list">
+    {% set checks = [
+        ('Career goal', report.goal_validation.goal_detected),
+        ('Detected category', report.goal_validation.category_detected),
+        ('Detection method', report.goal_validation.detection_source),
+        ('Roadmap matches goal', report.goal_validation.roadmap_matches_goal),
+        ('Colleges match goal', report.goal_validation.colleges_match_goal),
+        ('Scholarships match goal', report.goal_validation.scholarships_match_goal),
+        ('Exams match goal', report.goal_validation.exams_match_goal),
+        ('Courses match goal', report.goal_validation.courses_match_goal),
+    ] %}
+    {% for label, value in checks %}
+    <li><strong>{{ label }}:</strong>
+      {%- if value is sameas true or value is sameas false %} <span style="font-weight:600;{% if value %}color:#2e7d32;{% else %}color:#c62828;{% endif %}">{{ 'YES' if value else 'NO' }}</span>
+      {%- else %} {{ value }}{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% if report.goal_validation.all_ok %}
+  <p class="hint" style="color:#2e7d32;">All recommendations are aligned with your stated goal.</p>
+  {% else %}
+  <p class="hint" style="color:#c62828;">Recommendations did not fully align - please refine your goal and regenerate.</p>
+  {% endif %}
+</section>
+{% endif %}
+
+<section class="card reveal" style="padding:2.4rem 2.6rem;">
+  <span class="card-num">Career Direction</span>
+  <h2>Career options</h2>
+  <div class="chips">
+    {% for c in report.careers %}<span class="tag">{{ c }}</span>{% endfor %}
+  </div>
+</section>
+
+<section class="card reveal" style="padding:2.4rem 2.6rem;">
+  <span class="card-num">Your Roadmap</span>
+  <h2>The journey</h2>
+  <div class="timeline">
+    {% for phase in report.phases %}
+    <div class="tl-item">
+      <div class="tl-marker"></div>
+      <div class="tl-body">
+        <h3>{{ phase.phase }}</h3>
+        <span class="tl-duration">{{ phase.duration }}</span>
+        <ul>
+          {% for task in phase.tasks %}<li>{{ task }}</li>{% endfor %}
+        </ul>
+        <p class="tl-milestone">{{ phase.milestone }}</p>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="card reveal" style="padding:2.4rem 2.6rem;">
+  <span class="card-num">Financial Layout</span>
+  <h2>Budget plan <small>— per year</small></h2>
+  <div class="budget-grid">
+    {% set items = {'Tuition / Fees': report.budget_plan.tuition, 'Living & Rent': report.budget_plan.living, 'Books & Supplies': report.budget_plan.supplies, 'Exam & Coaching': report.budget_plan.exam_coaching, 'Emergency Fund': report.budget_plan.emergency} %}
+    {% for label, value in items.items() %}
+    <div class="budget-item">
+      <span class="budget-label">{{ label }}</span>
+      <span class="budget-value">{{ '{:,}'.format(value) }} INR</span>
+    </div>
+    {% endfor %}
+  </div>
+  <p class="tier-msg">{{ report.tier_msg }}</p>
+</section>
+
+<section class="card reveal" style="padding:2.4rem 2.6rem;">
+  <span class="card-num">Institutions</span>
+  <h2>Colleges for you</h2>
+  {% if report.colleges %}
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>College</th><th>Location</th><th>Type</th><th>Annual Fee</th><th>Rating</th></tr></thead>
+      <tbody>
+        {% for c in report.colleges %}
+        <tr>
+          <td><strong>{{ c.name }}</strong></td>
+          <td>{{ c.location }}</td>
+          <td>{{ c.type }}</td>
+          <td>{{ '{:,}'.format(c.annual_fee) }} {{ c.currency }}</td>
+          <td>{{ c.rating }}/10</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="hint">Sorted by fee fit. Fees in INR where marked; abroad fees are estimates.</p>
+  {% else %}
+  <p class="hint">No colleges matched this field + budget combination. Broaden your budget or field.</p>
+  {% endif %}
+</section>
+
+<section class="card reveal" style="padding:2.4rem 2.6rem;">
+  <span class="card-num">Funding</span>
+  <h2>Scholarships</h2>
+  <div class="scholarship-list">
+    {% for s in report.scholarships %}
+    <div class="scholarship-item">
+      <div class="sch-item-head">
+        <strong>{{ s.name }}</strong>
+        <span class="amount">{{ s.amount }}</span>
+      </div>
+      <p class="elig">Eligibility: {{ s.eligibility }}</p>
+      <a href="{{ s.link }}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Apply / More info</a>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="card reveal" style="padding:2.4rem 2.6rem;">
+  <span class="card-num">Knowledge</span>
+  <h2>Learning resources</h2>
+  {% for level, items in [('Starter', report.resources.basics), ('Intermediate', report.resources.intermediate), ('Advanced', report.resources.advanced)] %}
+  <h3 class="subhead">{{ level }}</h3>
+  <ul class="resource-list">
+    {% for r in items %}
+    <li>
+      <strong>{{ r.name }}</strong>
+      <span class="tag">{{ r.type }}</span>
+      {% if r.link %}<a href="{{ r.link }}" target="_blank" rel="noopener">Open</a>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</section>
+
+<section class="card reveal" style="padding:2.4rem 2.6rem;">
+  <span class="card-num">Guidance</span>
+  <h2>Tips &amp; tricks</h2>
+  <ul class="check-list">
+    {% for t in report.tips %}<li>{{ t }}</li>{% endfor %}
+  </ul>
+</section>
+
+<div class="cta-box reveal" style="margin-top:1rem;">
+  <span class="cta-accent a"></span>
+  <span class="cta-accent b"></span>
+  <h2>Keep refining</h2>
+  <p>Your roadmap is alive — update your answers as you grow.</p>
+  <div class="cta-row" style="justify-content:center;">
+    <a href="{{ url_for('assessment') }}" class="btn btn-ghost">Edit my answers</a>
+    <button class="btn btn-primary" onclick="window.print()">Print / Save PDF</button>
+  </div>
+</div>
+{% endblock %}

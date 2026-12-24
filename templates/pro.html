@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block body_class %}pro-page{% endblock %}
+{% block title %}PRO Studio — AI Career{% endblock %}
+{% block content %}
+
+<script>window.PRO_NAME = {{ (name or 'there')|tojson }};</script>
+
+<!-- Cinematic background video -->
+<div class="pro-bg" aria-hidden="true">
+  <video class="pro-bg-video" autoplay muted loop playsinline
+         poster="https://images.unsplash.com/photo-1518933166884-3c7ccebe50a2?q=80&w=1920&auto=format&fit=crop">
+    <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260314_131748_f2ca2a28-fed7-44c8-b9a9-bd9acdd5ec31.mp4" type="video/mp4">
+  </video>
+  <div class="pro-bg-overlay"></div>
+</div>
+
+<!-- Glassmorphic navigation -->
+<header class="pro-nav">
+  <div class="pro-nav-inner">
+    <a class="pro-brand" href="{{ url_for('about') }}">AI<em>Career</em><sup>&reg;</sup></a>
+    <nav class="pro-links">
+      <a href="#studio">Studio</a>
+      <a href="#mentor">Mentor</a>
+      <a href="{{ url_for('assessment') }}" class="pro-links-cta">Build Roadmap</a>
+      <a href="{{ url_for('logout') }}">Exit</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="pro-hero" id="studio">
+  <div class="pro-hero-copy">
+    <span class="pro-eyebrow animate-fade-rise">PRO Studio</span>
+    <h1 class="pro-title animate-fade-rise">Where dreams <em>rise</em> through the silence.</h1>
+    <p class="pro-sub animate-fade-rise-delay">Your personal career mentor. Ask anything — careers, exams, colleges, scholarships — and get answers that feel human, backed by the full engine.</p>
+    <div class="pro-cta animate-fade-rise-delay-2">
+      <a href="#mentor" class="pro-btn pro-btn-primary glow">Chat with EMMA</a>
+      <a href="{{ url_for('assessment') }}" class="pro-btn">Build Roadmap</a>
+    </div>
+  </div>
+</section>
+
+<!-- Feature strip -->
+<section class="pro-strip">
+  <div class="pro-strip-inner">
+    <div class="pro-feature reveal">
+      <span class="pro-feature-num">01</span>
+      <h3>Intelligent mentor</h3>
+      <p>EMMA answers instantly with deep, personalised guidance on careers, exams and funding.</p>
+    </div>
+    <div class="pro-feature reveal d1">
+      <span class="pro-feature-num">02</span>
+      <h3>Deep intelligence</h3>
+      <p>Careers, JEE/NEET/UPSC, scholarships, colleges and study systems — all in one calm space.</p>
+    </div>
+    <div class="pro-feature reveal d2">
+      <span class="pro-feature-num">03</span>
+      <h3>Unlimited roadmaps</h3>
+      <p>Regenerate and refine your personalised roadmap as your ambitions evolve.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Chat with EMMA -->
+<section class="pro-chat-section" id="mentor">
+  <div class="pro-chat-head reveal">
+    <span class="pro-eyebrow">Mentor</span>
+    <h2>Chat with <em>EMMA</em></h2>
+    <p class="pro-sub">Your mentor never sleeps. Try "roadmap for medicine", "best colleges for AI" or "scholarships for engineering".</p>
+  </div>
+  <div class="pro-chat reveal d1">
+    <div class="chat-log" id="chatLog" role="log" aria-live="polite"></div>
+    <form class="chat-form" id="chatForm" action="{{ url_for('pro_chat') }}">
+      <input id="chatInput" type="text" placeholder="Ask about careers, exams, scholarships..." autocomplete="off" required>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+</section>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/pro.js') }}" defer></script>
+{% endblock %}
