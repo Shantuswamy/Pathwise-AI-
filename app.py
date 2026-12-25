@@ -10,7 +10,11 @@ from engine.career_engine import generate_report, FIELD_SKILLS, EDU_LEVELS, FIEL
 from engine.mentor import mentor_reply
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DB_PATH = os.path.join(BASE_DIR, "data", "users.db")
+# Point to /tmp when deployed, or local folder when testing on Windows
+if os.environ.get("VERCEL") or os.path.exists("/var/task"):
+    DB_PATH = "/tmp/database.db"  # Replace 'database.db' with your actual .db filename
+else:
+    DB_PATH = "database.db"       # Replace 'database.db' with your actual .db filename
 
 app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY", secrets.token_hex(32))
