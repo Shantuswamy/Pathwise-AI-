@@ -5,29 +5,34 @@ import json
 import secrets
 from functools import wraps
 from flask import Flask, render_template, request, redirect, url_for, session, flash, jsonify, abort
-
 from engine.career_engine import generate_report, FIELD_SKILLS, EDU_LEVELS, FIELD_DEGREES
 from engine.mentor import mentor_reply
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-# Point to /tmp when deployed, or local folder when testing on Windows
+
 if os.environ.get("VERCEL") or os.path.exists("/var/task"):
-    DB_PATH = r"data\users.db"  # Replace 'database.db' with your actual .db filename
+    DB_PATH = "/tmp/users.db"
 else:
-    DB_PATH = r"data\users.db"       # Replace 'database.db' with your actual .db filename
+    DB_PATH = os.path.join(BASE_DIR, "data", "users.db")
 
 app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY", secrets.token_hex(32))
 
+_db_initialized = False
+
 
 def get_db():
+    global _db_initialized
+    os.makedirs(os.path.dirname(os.path.abspath(DB_PATH)), exist_ok=True)
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
+    if not _db_initialized or not os.path.exists(DB_PATH):
+        _db_initialized = True
+        _create_tables(conn)
     return conn
 
 
-def init_db():
-    conn = get_db()
+def _create_tables(conn):
     conn.execute(
         """CREATE TABLE IF NOT EXISTS users (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -49,7 +54,15 @@ def init_db():
         )"""
     )
     conn.commit()
+
+
+def init_db():
+    conn = get_db()
+    _create_tables(conn)
     conn.close()
+
+
+init_db()
 
 
 def hash_password(password):
